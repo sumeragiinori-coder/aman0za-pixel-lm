@@ -1,0 +1,43 @@
+AmaN0zA - quantum-inspired Pixel-style language model research
+Copyright 2026 The AmaN0zA project contributors
+
+Contributors
+------------
+* The AmaN0zA project (repository owner, 皇杞 禱璃): concept, ideas by 皇杞 禱璃, direction, review
+* Claude Opus 5.5 (Anthropic): design and implementation, Claude ideas, experiments,
+  research ledger and reports
+
+Licensing
+---------
+* Source code (app/, launcher/, docs/papers/build.py and other program files):
+  Apache License, Version 2.0 (see LICENSE).
+* App design format (everything in design-format/, including its README):
+  Apache License, Version 2.0 (see design-format/LICENSE).
+* Documentation and research text (other README files, research/, docs/papers/src/,
+  docs/papers/pdf/ and the generated figures and tables):
+  Creative Commons Attribution 4.0 International (CC BY 4.0), see docs/LICENSE-docs.md.
+
+Third-party material
+--------------------
+* Feather Icons (MIT License, Copyright (c) 2013-2023 Cole Bemis): icons in
+  app/studio/static/index.html and design-format/. See THIRD_PARTY_NOTICES.md.
+
+Acknowledgements
+----------------
+The Pixel-style text representation (three UTF-8 bytes per RGB "pixel") follows
+the idea of "Pixel" by Summer110622 (https://github.com/Summer110622/Pixel),
+released under the MIT License. The code in this repository is an independent
+implementation; no source files of that project are included.
+
+Training data (not included in this repository)
+-----------------------------------------------
+The trained models described in the reports were trained on the following
+datasets, which carry their own licenses. Model weights are not part of this
+repository; anyone who redistributes weights trained on these data must follow
+the terms of each dataset (in particular the share-alike terms of CC BY-SA).
+* wikimedia/wikipedia (Japanese)          - CC BY-SA 4.0 (and GFDL)
+* codeparrot/codeparrot-clean             - source code collected from GitHub under
+                                            various open-source licenses
+* llm-jp/oasst2-33k-ja                    - Apache License 2.0
+* kunishou/databricks-dolly-15k-ja        - CC BY-SA 3.0
+Check each dataset card for the current terms before reuse.

@@ -1,0 +1,246 @@
+{
+ "swiglu+qbyte": {
+  "sec": 0.154,
+  "peak_gb": 1.75
+ },
+ "swiglu+qbyte+arch_bornmem": {
+  "sec": 0.172,
+  "peak_gb": 2.54
+ },
+ "swiglu+qbyte+arch_phasemem": {
+  "sec": 0.161,
+  "peak_gb": 2.25
+ },
+ "swiglu+qbyte+arch_bloch": {
+  "sec": 0.266,
+  "peak_gb": 2.39
+ },
+ "swiglu+qbyte+arch_bornmem2": {
+  "sec": 0.172,
+  "peak_gb": 2.53
+ },
+ "swiglu+qbyte+arch_bloch_sel": {
+  "sec": 0.736,
+  "peak_gb": 2.27
+ },
+ "swiglu+qbyte+arch_decohere": {
+  "sec": 0.193,
+  "peak_gb": 2.54
+ },
+ "swiglu+qbyte+arch_echo": {
+  "sec": 2.028,
+  "peak_gb": 2.92
+ },
+ "swiglu+qbyte+arch_rabi": {
+  "sec": 2.034,
+  "peak_gb": 3.09
+ },
+ "swiglu+qbyte+arch_collapse": {
+  "sec": 0.223,
+  "peak_gb": 3.21
+ },
+ "swiglu+qbyte+arch_photon": {
+  "sec": 0.191,
+  "peak_gb": 2.19
+ },
+ "swiglu+qbyte+arch_qres": {
+  "sec": 1.175,
+  "peak_gb": 2.41
+ },
+ "swiglu+qbyte+arch_abphase": {
+  "sec": 0.167,
+  "peak_gb": 2.27
+ },
+ "swiglu+qbyte+arch_gravdark": {
+  "sec": 0.25,
+  "peak_gb": 3.46
+ },
+ "swiglu+qbyte+arch_hawking": {
+  "sec": 0.223,
+  "peak_gb": 3.82
+ },
+ "swiglu+qbyte+arch_shor": {
+  "sec": 0.144,
+  "peak_gb": 1.85
+ },
+ "swiglu+qbyte+arch_neutrino": {
+  "sec": 0.517,
+  "peak_gb": 2.98
+ },
+ "swiglu+qbyte+arch_dicke": {
+  "sec": 0.294,
+  "peak_gb": 1.95
+ },
+ "swiglu+qbyte+arch_magnon": {
+  "sec": 0.211,
+  "peak_gb": 2.02
+ },
+ "swiglu+qbyte+arch_mipt": {
+  "sec": 0.394,
+  "peak_gb": 4.03
+ },
+ "swiglu+qbyte+arch_tcrystal": {
+  "sec": 0.263,
+  "peak_gb": 1.87
+ },
+ "swiglu+qbyte+arch_ctime": {
+  "sec": 0.261,
+  "peak_gb": 3.18
+ },
+ "swiglu+qbyte+arch_pathint": {
+  "sec": 0.86,
+  "peak_gb": 3.96
+ },
+ "swiglu+qbyte+ffn_mzi": {
+  "sec": 0.214,
+  "peak_gb": 2.4
+ },
+ "swiglu+qbyte+ffn_tritter": {
+  "sec": 0.206,
+  "peak_gb": 2.35
+ },
+ "swiglu+qbyte+ffn_ising": {
+  "sec": 0.18,
+  "peak_gb": 2.09
+ },
+ "swiglu+qbyte+ffn_ptrace": {
+  "sec": 0.243,
+  "peak_gb": 1.83
+ },
+ "swiglu+qbyte+ffn_unitary": {
+  "sec": 0.248,
+  "peak_gb": 2.18
+ },
+ "swiglu+qbyte+ffn_imagtime": {
+  "sec": 0.244,
+  "peak_gb": 2.6
+ },
+ "swiglu+qbyte+ffn_spike": {
+  "sec": 0.234,
+  "peak_gb": 2.74
+ },
+ "swiglu+qbyte+ffn_crossbar": {
+  "sec": 0.16,
+  "peak_gb": 1.76
+ },
+ "swiglu+qbyte+ffn_hom": {
+  "sec": 0.211,
+  "peak_gb": 2.05
+ },
+ "swiglu+qbyte+ffn_ring": {
+  "sec": 0.187,
+  "peak_gb": 2.27
+ },
+ "swiglu+qbyte+ffn_sphere": {
+  "sec": 0.187,
+  "peak_gb": 2.26
+ },
+ "swiglu+qbyte+ffn_mobius": {
+  "sec": 0.182,
+  "peak_gb": 2.26
+ },
+ "swiglu+qbyte+ffn_mobius2": {
+  "sec": 0.182,
+  "peak_gb": 2.26
+ },
+ "swiglu+qbyte+ffn_mobius3": {
+  "sec": 0.184,
+  "peak_gb": 2.26
+ },
+ "swiglu+qbyte+ffn_gravdark": {
+  "sec": 0.851,
+  "peak_gb": 3.03
+ },
+ "swiglu+qbyte+ffn_fock": {
+  "sec": 0.164,
+  "peak_gb": 1.87
+ },
+ "swiglu+qbyte+ffn_berry": {
+  "sec": 0.23,
+  "peak_gb": 2.85
+ },
+ "swiglu+qbyte+ffn_fermi": {
+  "sec": 0.217,
+  "peak_gb": 2.05
+ },
+ "swiglu+qbyte+ffn_tunnel": {
+  "sec": 0.237,
+  "peak_gb": 3.42
+ },
+ "swiglu+qbyte+ffn_neutralino": {
+  "sec": 2.231,
+  "peak_gb": 2.38
+ },
+ "swiglu+qbyte+ffn_skyrmion": {
+  "sec": 0.347,
+  "peak_gb": 3.77
+ },
+ "swiglu+qbyte+ffn_bcs": {
+  "sec": 1.069,
+  "peak_gb": 3.66
+ },
+ "swiglu+qbyte+ffn_qaoa": {
+  "sec": 1.42,
+  "peak_gb": 3.99
+ },
+ "swiglu+qbyte+ffn_anyon": {
+  "sec": 0.532,
+  "peak_gb": 3.07
+ },
+ "swiglu+qbyte+ffn_grover": {
+  "sec": 0.229,
+  "peak_gb": 3.51
+ },
+ "swiglu+qbyte+ffn_hadron": {
+  "sec": 0.368,
+  "peak_gb": 3.41
+ },
+ "swiglu+qbyte+ffn_polariton": {
+  "sec": 0.179,
+  "peak_gb": 1.96
+ },
+ "swiglu+qbyte+ffn_mbl": {
+  "sec": 0.368,
+  "peak_gb": 2.59
+ },
+ "swiglu+qbyte+ffn_darwin": {
+  "sec": 0.179,
+  "peak_gb": 2.12
+ },
+ "swiglu+qbyte+ffn_superpose": {
+  "sec": 0.157,
+  "peak_gb": 2.05
+ },
+ "swiglu+qbyte+swapgate": {
+  "sec": 0.164,
+  "peak_gb": 1.93
+ },
+ "swiglu+qbyte+bg_prior": {
+  "sec": 0.149,
+  "peak_gb": 1.76
+ },
+ "swiglu+qbyte+rg_share": {
+  "sec": 0.141,
+  "peak_gb": 1.81
+ },
+ "swiglu+qbyte+landauer": {
+  "sec": 0.153,
+  "peak_gb": 1.98
+ },
+ "swiglu+qbyte+surprise": {
+  "sec": 0.187,
+  "peak_gb": 1.75
+ },
+ "swiglu+qbyte+postselect": {
+  "sec": 0.182,
+  "peak_gb": 1.84
+ },
+ "swiglu+qbyte+arch_baryon": {
+  "sec": 1.238,
+  "peak_gb": 1.67
+ },
+ "swiglu+qbyte+ffn_exciton": {
+  "sec": 12.127,
+  "peak_gb": 3.21
+ }
+}

@@ -1,0 +1,34 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# large data: keep only manifests / cards / logs in git
+datasets/_hf_cache/
+datasets/**/*.bin
+datasets/**/*.npy
+models/**/*.pt
+models/**/*.tmp
+
+# personal / runtime
+userdata/
+logs/
+
+# build output (exe live next to this folder)
+*.exe
+
+# downloaded base models (delete after training)
+models/_hf/
+
+# report build intermediates (HTML, headless browser profile)
+docs/papers/out/
+
+# live progress for the progress page (rewritten every 20 s)
+app/experiments/results/blend_progress.*
+app/experiments/results/ckpt/
+
+# public papers repository (its own git repository, see docs/papers/make_public.py)
+docs/papers/public/
+
+# public snapshot repository aman0za-pixel-lm (its own git repository, see docs/public/make_public_repo.py)
+.public_repo/

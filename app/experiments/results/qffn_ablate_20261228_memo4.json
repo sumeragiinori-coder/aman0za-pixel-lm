@@ -1,0 +1,37 @@
+{
+ "args": {
+  "models": [
+   "../models/_exp/qffn_qbyte.pt",
+   "../models/_exp/qffn_arch_qsann_qbyte.pt"
+  ],
+  "out": "experiments/results/qffn_ablate_20261228_memo4.json"
+ },
+ "results": [
+  {
+   "model": "qffn_qbyte.pt",
+   "kind": "qffn+qbyte",
+   "cphase_deg": {
+    "mean": 79.4,
+    "min": 76.0,
+    "max": 87.5,
+    "mean_abs_change_from_init": 10.63
+   },
+   "trained": 1.9787,
+   "no_cphase": 4.3108,
+   "no_ffn": 6.0042
+  },
+  {
+   "model": "qffn_arch_qsann_qbyte.pt",
+   "kind": "qffn+arch_qsann+qbyte",
+   "cphase_deg": {
+    "mean": 79.2,
+    "min": 76.0,
+    "max": 88.1,
+    "mean_abs_change_from_init": 10.78
+   },
+   "trained": 2.2592,
+   "no_cphase": 4.0959,
+   "no_ffn": 4.0691
+  }
+ ]
+}

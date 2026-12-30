@@ -1,0 +1,45 @@
+@page { size: A4; margin: 20mm 18mm 22mm 18mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font: 8.5pt "Noto Sans JP", "Yu Gothic", sans-serif; color: #555; } }
+@page :first { @bottom-center { content: none; } }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font: 10.2pt/1.78 "Noto Serif JP", "Yu Mincho", serif; color: #111; text-align: justify; }
+h1, h2, h3, h4, .series, .subtitle, .meta, th, .caption, .toc { font-family: "Noto Sans JP", "Yu Gothic", sans-serif; }
+h1.chapter { font-size: 16pt; margin: 30px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #222; break-after: avoid; }
+.toc + h1.chapter { margin-top: 0; }
+h2 { font-size: 12.8pt; margin: 20px 0 6px; break-after: avoid; }
+h3 { font-size: 11pt; margin: 14px 0 4px; break-after: avoid; }
+h4 { font-size: 10.2pt; margin: 10px 0 2px; break-after: avoid; }
+.num { color: #444; margin-right: .3em; }
+p { margin: 0 0 7px; text-indent: 1em; }
+li > p, .note p { text-indent: 0; }
+ul, ol { margin: 2px 0 8px 1.4em; padding: 0; } li { margin: 1px 0; }
+code { font: 8.8pt "Consolas", "BIZ UDGothic", monospace; background: #f1f2f4; padding: 0 3px; border-radius: 2px; }
+pre { font: 8.4pt/1.45 "Consolas", "BIZ UDGothic", monospace; background: #f5f6f8; border: 1px solid #dde; padding: 7px 9px; white-space: pre-wrap; break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 9pt; line-height: 1.5; break-inside: auto; }
+table.small { font-size: 8.2pt; }
+th, td { border-top: 1px solid #ccc; border-bottom: 1px solid #ccc; padding: 3px 5px; vertical-align: top; text-align: left; }
+thead th { border-top: 1.5px solid #222; border-bottom: 1px solid #222; background: #f3f4f6; }
+tbody tr:last-child td { border-bottom: 1.5px solid #222; }
+tr { break-inside: avoid; }
+.eq { text-align: center; margin: 8px 0 10px; font-family: "Cambria Math", "Noto Serif JP", serif; font-size: 10.6pt; text-indent: 0; }
+.note { border-left: 3px solid #8a9bb5; background: #f4f6fa; padding: 5px 9px; margin: 6px 0 10px; font-size: 9.4pt; }
+.caption { font-size: 8.8pt; color: #333; text-indent: 0; text-align: center; margin: 2px 0 10px; }
+svg.fig { width: 100%; height: auto; font-family: "Noto Sans JP", sans-serif; break-inside: avoid; }
+a { color: #1f4e8c; text-decoration: none; }
+/* cover */
+.cover { height: 240mm; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page; }
+.cover .series { font-size: 11pt; letter-spacing: .25em; color: #556; margin-bottom: 18px; }
+.cover .title { font-size: 23pt; line-height: 1.45; margin: 0 0 14px; border: none; }
+.cover .subtitle { font-size: 12pt; color: #333; margin-bottom: 40px; }
+.cover .meta { font-size: 9.5pt; color: #444; line-height: 1.9; }
+/* toc */
+.toc { break-after: page; }
+.toch { font-size: 15pt; border-bottom: 2px solid #222; padding-bottom: 5px; }
+.toc a { color: #111; display: flex; align-items: baseline; }
+.toc .t1 { font-weight: 700; margin-top: 7px; font-size: 10.4pt; }
+.toc .t2 { margin-left: 2.2em; font-size: 9.4pt; }
+.toc .tn { min-width: 2.6em; color: #444; }
+.toc .tt { flex: 1; border-bottom: 1px dotted #bbb; margin-right: 6px; }
+.toc .tp { min-width: 2em; text-align: right; }
+/* idea catalogue */
+.ideas h3 { font-size: 10.4pt; border-top: 1px solid #bbb; padding-top: 6px; }

@@ -1,0 +1,5021 @@
+[
+  {
+    "kind": "blend+define+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1524,
+        "tomography_entropy_bits": 6.243,
+        "effective_rank_of_256": 75.7,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.783,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3455,
+        "tomography_entropy_bits": 6.182,
+        "effective_rank_of_256": 72.6,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.667,
+          2.36
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4794,
+        "tomography_entropy_bits": 5.767,
+        "effective_rank_of_256": 54.5,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.09,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+fold+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1567,
+        "tomography_entropy_bits": 6.376,
+        "effective_rank_of_256": 83.1,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.996,
+          2.752
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3221,
+        "tomography_entropy_bits": 6.35,
+        "effective_rank_of_256": 81.6,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.762,
+          2.414
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4252,
+        "tomography_entropy_bits": 5.727,
+        "effective_rank_of_256": 53.0,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.247,
+          2.729
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+fold+thick+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.138,
+        "tomography_entropy_bits": 6.329,
+        "effective_rank_of_256": 80.4,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.988,
+          2.557
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3214,
+        "tomography_entropy_bits": 6.243,
+        "effective_rank_of_256": 75.7,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.572,
+          2.449
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4149,
+        "tomography_entropy_bits": 5.835,
+        "effective_rank_of_256": 57.1,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.732,
+          2.567
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+neg+hue+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1441,
+        "tomography_entropy_bits": 6.337,
+        "effective_rank_of_256": 80.8,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.81,
+          2.558
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2426,
+        "tomography_entropy_bits": 6.54,
+        "effective_rank_of_256": 93.1,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.789,
+          2.338
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5343,
+        "tomography_entropy_bits": 5.721,
+        "effective_rank_of_256": 52.7,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          2.003,
+          2.701
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+neg+hue+ripple+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1742,
+        "tomography_entropy_bits": 6.481,
+        "effective_rank_of_256": 89.3,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.612,
+          2.519
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2525,
+        "tomography_entropy_bits": 6.442,
+        "effective_rank_of_256": 87.0,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.994,
+          2.531
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5269,
+        "tomography_entropy_bits": 5.765,
+        "effective_rank_of_256": 54.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.112,
+          2.692
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+peel+define+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1847,
+        "tomography_entropy_bits": 6.15,
+        "effective_rank_of_256": 71.0,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.78,
+          2.647
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3661,
+        "tomography_entropy_bits": 5.515,
+        "effective_rank_of_256": 45.7,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.687,
+          2.315
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.508,
+        "tomography_entropy_bits": 5.124,
+        "effective_rank_of_256": 34.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.183,
+          2.746
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+peel+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2173,
+        "tomography_entropy_bits": 6.478,
+        "effective_rank_of_256": 89.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.807,
+          2.446
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3192,
+        "tomography_entropy_bits": 6.464,
+        "effective_rank_of_256": 88.3,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.7,
+          2.66
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.452,
+        "tomography_entropy_bits": 5.854,
+        "effective_rank_of_256": 57.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.109,
+          2.727
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1637,
+        "tomography_entropy_bits": 6.313,
+        "effective_rank_of_256": 79.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.899,
+          2.571
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3203,
+        "tomography_entropy_bits": 6.562,
+        "effective_rank_of_256": 94.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.566,
+          2.51
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4013,
+        "tomography_entropy_bits": 6.053,
+        "effective_rank_of_256": 66.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.256,
+          2.602
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+ripple+peel+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1699,
+        "tomography_entropy_bits": 6.519,
+        "effective_rank_of_256": 91.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.852,
+          2.654
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.33,
+        "tomography_entropy_bits": 6.482,
+        "effective_rank_of_256": 89.4,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.623,
+          2.394
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3746,
+        "tomography_entropy_bits": 5.882,
+        "effective_rank_of_256": 59.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.917,
+          2.48
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+ripple+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.161,
+        "tomography_entropy_bits": 6.242,
+        "effective_rank_of_256": 75.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.964,
+          2.564
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.328,
+        "tomography_entropy_bits": 6.098,
+        "effective_rank_of_256": 68.5,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.804,
+          2.385
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4571,
+        "tomography_entropy_bits": 5.541,
+        "effective_rank_of_256": 46.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.063,
+          2.393
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+shadow+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1498,
+        "tomography_entropy_bits": 6.332,
+        "effective_rank_of_256": 80.6,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.844,
+          2.6
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.29,
+        "tomography_entropy_bits": 6.588,
+        "effective_rank_of_256": 96.2,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.862,
+          2.529
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3907,
+        "tomography_entropy_bits": 5.503,
+        "effective_rank_of_256": 45.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.059,
+          2.536
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+shatter+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1083,
+        "tomography_entropy_bits": 6.398,
+        "effective_rank_of_256": 84.3,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.982,
+          2.48
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2402,
+        "tomography_entropy_bits": 6.572,
+        "effective_rank_of_256": 95.2,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.769,
+          2.495
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3618,
+        "tomography_entropy_bits": 5.877,
+        "effective_rank_of_256": 58.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.926,
+          2.543
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+thick+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1528,
+        "tomography_entropy_bits": 6.438,
+        "effective_rank_of_256": 86.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.944,
+          2.602
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3059,
+        "tomography_entropy_bits": 6.399,
+        "effective_rank_of_256": 84.4,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.818,
+          2.449
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4095,
+        "tomography_entropy_bits": 5.952,
+        "effective_rank_of_256": 61.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.12,
+          2.643
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+thick+shadow+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1319,
+        "tomography_entropy_bits": 6.44,
+        "effective_rank_of_256": 86.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.901,
+          2.479
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3392,
+        "tomography_entropy_bits": 6.192,
+        "effective_rank_of_256": 73.1,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.574,
+          2.55
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4511,
+        "tomography_entropy_bits": 5.436,
+        "effective_rank_of_256": 43.3,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.045,
+          2.439
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+thick+wrap+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2237,
+        "tomography_entropy_bits": 6.726,
+        "effective_rank_of_256": 105.9,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.551,
+          2.575
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3594,
+        "tomography_entropy_bits": 6.491,
+        "effective_rank_of_256": 89.9,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.727,
+          2.434
+        ],
+        "pairs_violating_bell_(max>2)": 9,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4627,
+        "tomography_entropy_bits": 5.855,
+        "effective_rank_of_256": 57.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.075,
+          2.66
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+define+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.145,
+        "tomography_entropy_bits": 6.333,
+        "effective_rank_of_256": 80.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.911,
+          2.493
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3683,
+        "tomography_entropy_bits": 5.742,
+        "effective_rank_of_256": 53.5,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.813,
+          2.438
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5757,
+        "tomography_entropy_bits": 5.305,
+        "effective_rank_of_256": 39.5,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.796,
+          2.51
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+peel+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1785,
+        "tomography_entropy_bits": 6.626,
+        "effective_rank_of_256": 98.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.893,
+          2.537
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3205,
+        "tomography_entropy_bits": 6.145,
+        "effective_rank_of_256": 70.8,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.745,
+          2.475
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5012,
+        "tomography_entropy_bits": 5.604,
+        "effective_rank_of_256": 48.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.964,
+          2.617
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1363,
+        "tomography_entropy_bits": 6.582,
+        "effective_rank_of_256": 95.8,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.629,
+          2.436
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3265,
+        "tomography_entropy_bits": 6.569,
+        "effective_rank_of_256": 94.9,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.687,
+          2.512
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5748,
+        "tomography_entropy_bits": 6.067,
+        "effective_rank_of_256": 67.0,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.707,
+          2.516
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+ripple+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.159,
+        "tomography_entropy_bits": 6.601,
+        "effective_rank_of_256": 97.1,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.705,
+          2.678
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3312,
+        "tomography_entropy_bits": 6.322,
+        "effective_rank_of_256": 80.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.75,
+          2.525
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5934,
+        "tomography_entropy_bits": 6.148,
+        "effective_rank_of_256": 70.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.811,
+          2.61
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+shadow+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1643,
+        "tomography_entropy_bits": 6.522,
+        "effective_rank_of_256": 91.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.891,
+          2.582
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.338,
+        "tomography_entropy_bits": 6.509,
+        "effective_rank_of_256": 91.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.877,
+          2.4
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6157,
+        "tomography_entropy_bits": 6.08,
+        "effective_rank_of_256": 67.6,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.921,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+shatter+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0932,
+        "tomography_entropy_bits": 6.596,
+        "effective_rank_of_256": 96.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.896,
+          2.57
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2553,
+        "tomography_entropy_bits": 6.24,
+        "effective_rank_of_256": 75.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.821,
+          2.683
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5093,
+        "tomography_entropy_bits": 5.847,
+        "effective_rank_of_256": 57.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.881,
+          2.458
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+thick+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1575,
+        "tomography_entropy_bits": 6.419,
+        "effective_rank_of_256": 85.6,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.964,
+          2.583
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3503,
+        "tomography_entropy_bits": 6.592,
+        "effective_rank_of_256": 96.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.593,
+          2.35
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5735,
+        "tomography_entropy_bits": 6.341,
+        "effective_rank_of_256": 81.1,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.958,
+          2.464
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+twist_depth+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1359,
+        "tomography_entropy_bits": 6.415,
+        "effective_rank_of_256": 85.3,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.915,
+          2.559
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3284,
+        "tomography_entropy_bits": 6.066,
+        "effective_rank_of_256": 67.0,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.753,
+          2.508
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6193,
+        "tomography_entropy_bits": 6.134,
+        "effective_rank_of_256": 70.2,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          2.012,
+          2.517
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+tri+half+wrap+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.211,
+        "tomography_entropy_bits": 6.925,
+        "effective_rank_of_256": 121.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.642,
+          2.617
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3506,
+        "tomography_entropy_bits": 6.706,
+        "effective_rank_of_256": 104.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.657,
+          2.521
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4503,
+        "tomography_entropy_bits": 6.179,
+        "effective_rank_of_256": 72.5,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          2.147,
+          2.67
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1111,
+        "tomography_entropy_bits": 6.757,
+        "effective_rank_of_256": 108.2,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.953,
+          2.533
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2039,
+        "tomography_entropy_bits": 7.149,
+        "effective_rank_of_256": 141.9,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.755,
+          2.522
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5193,
+        "tomography_entropy_bits": 6.424,
+        "effective_rank_of_256": 85.9,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.594,
+          2.525
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+twist_depth+shatter+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0729,
+        "tomography_entropy_bits": 6.517,
+        "effective_rank_of_256": 91.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.928,
+          2.614
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2394,
+        "tomography_entropy_bits": 6.451,
+        "effective_rank_of_256": 87.5,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.766,
+          2.473
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3341,
+        "tomography_entropy_bits": 5.852,
+        "effective_rank_of_256": 57.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.169,
+          2.622
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+twist_depth+thick+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1502,
+        "tomography_entropy_bits": 6.273,
+        "effective_rank_of_256": 77.4,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.871,
+          2.574
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3316,
+        "tomography_entropy_bits": 6.281,
+        "effective_rank_of_256": 77.8,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.518,
+          2.316
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3998,
+        "tomography_entropy_bits": 5.958,
+        "effective_rank_of_256": 62.2,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.029,
+          2.455
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+wrap+peel+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2101,
+        "tomography_entropy_bits": 6.612,
+        "effective_rank_of_256": 97.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.758,
+          2.571
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3334,
+        "tomography_entropy_bits": 6.159,
+        "effective_rank_of_256": 71.4,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.752,
+          2.326
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5112,
+        "tomography_entropy_bits": 5.88,
+        "effective_rank_of_256": 58.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.037,
+          2.729
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+wrap+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2238,
+        "tomography_entropy_bits": 6.73,
+        "effective_rank_of_256": 106.2,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.776,
+          2.566
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3898,
+        "tomography_entropy_bits": 6.478,
+        "effective_rank_of_256": 89.2,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.71,
+          2.461
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4391,
+        "tomography_entropy_bits": 6.26,
+        "effective_rank_of_256": 76.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.899,
+          2.514
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+wrap+shadow+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2366,
+        "tomography_entropy_bits": 6.533,
+        "effective_rank_of_256": 92.6,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.808,
+          2.653
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3315,
+        "tomography_entropy_bits": 6.549,
+        "effective_rank_of_256": 93.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.647,
+          2.383
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4309,
+        "tomography_entropy_bits": 6.34,
+        "effective_rank_of_256": 81.0,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          2.024,
+          2.677
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+zeno+define+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1705,
+        "tomography_entropy_bits": 6.529,
+        "effective_rank_of_256": 92.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.924,
+          2.65
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3012,
+        "tomography_entropy_bits": 6.336,
+        "effective_rank_of_256": 80.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.799,
+          2.346
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4838,
+        "tomography_entropy_bits": 4.702,
+        "effective_rank_of_256": 26.0,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.084,
+          2.641
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+zeno+ripple+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1777,
+        "tomography_entropy_bits": 6.604,
+        "effective_rank_of_256": 97.3,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.864,
+          2.454
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3123,
+        "tomography_entropy_bits": 6.644,
+        "effective_rank_of_256": 100.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.805,
+          2.407
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4871,
+        "tomography_entropy_bits": 5.602,
+        "effective_rank_of_256": 48.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.969,
+          2.529
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "blend+zeno+wrap+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.2362,
+        "tomography_entropy_bits": 6.626,
+        "effective_rank_of_256": 98.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.797,
+          2.382
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3488,
+        "tomography_entropy_bits": 6.537,
+        "effective_rank_of_256": 92.9,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.817,
+          2.481
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4684,
+        "tomography_entropy_bits": 6.196,
+        "effective_rank_of_256": 73.3,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.901,
+          2.547
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "none+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0847,
+        "tomography_entropy_bits": 7.07,
+        "effective_rank_of_256": 134.4,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.657,
+          2.461
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3013,
+        "tomography_entropy_bits": 6.556,
+        "effective_rank_of_256": 94.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.65,
+          2.33
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5387,
+        "tomography_entropy_bits": 6.035,
+        "effective_rank_of_256": 65.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.982,
+          2.517
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "qffn+arch_qsann+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1152,
+        "tomography_entropy_bits": 5.789,
+        "effective_rank_of_256": 55.3,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.746,
+          2.661
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2995,
+        "tomography_entropy_bits": 5.749,
+        "effective_rank_of_256": 53.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.839,
+          2.516
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3717,
+        "tomography_entropy_bits": 5.021,
+        "effective_rank_of_256": 32.5,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.907,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "qffn+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.087,
+        "tomography_entropy_bits": 6.351,
+        "effective_rank_of_256": 81.7,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.888,
+          2.577
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3348,
+        "tomography_entropy_bits": 5.895,
+        "effective_rank_of_256": 59.5,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.785,
+          2.568
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.49,
+        "tomography_entropy_bits": 4.677,
+        "effective_rank_of_256": 25.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.862,
+          2.567
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_fnet+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0991,
+        "tomography_entropy_bits": 6.487,
+        "effective_rank_of_256": 89.7,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.736,
+          2.433
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.4169,
+        "tomography_entropy_bits": 6.248,
+        "effective_rank_of_256": 76.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.699,
+          2.481
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6297,
+        "tomography_entropy_bits": 5.784,
+        "effective_rank_of_256": 55.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.694,
+          2.614
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_fnet+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0771,
+        "tomography_entropy_bits": 6.927,
+        "effective_rank_of_256": 121.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.637,
+          2.587
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3918,
+        "tomography_entropy_bits": 5.856,
+        "effective_rank_of_256": 57.9,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.973,
+          2.652
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6329,
+        "tomography_entropy_bits": 5.757,
+        "effective_rank_of_256": 54.1,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.038,
+          2.711
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_griffin+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0166,
+        "tomography_entropy_bits": 6.794,
+        "effective_rank_of_256": 111.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.663,
+          2.553
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3597,
+        "tomography_entropy_bits": 5.142,
+        "effective_rank_of_256": 35.3,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.933,
+          2.591
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5518,
+        "tomography_entropy_bits": 5.252,
+        "effective_rank_of_256": 38.1,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.531,
+          2.591
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_griffin+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0174,
+        "tomography_entropy_bits": 6.878,
+        "effective_rank_of_256": 117.6,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.706,
+          2.468
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.1525,
+        "tomography_entropy_bits": 5.959,
+        "effective_rank_of_256": 62.2,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.879,
+          2.579
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4055,
+        "tomography_entropy_bits": 5.144,
+        "effective_rank_of_256": 35.4,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.0,
+          2.517
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_mamba2+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0248,
+        "tomography_entropy_bits": 6.82,
+        "effective_rank_of_256": 113.0,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.812,
+          2.548
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2939,
+        "tomography_entropy_bits": 5.548,
+        "effective_rank_of_256": 46.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.926,
+          2.504
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4865,
+        "tomography_entropy_bits": 4.264,
+        "effective_rank_of_256": 19.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.762,
+          2.403
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_mamba2+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0172,
+        "tomography_entropy_bits": 7.056,
+        "effective_rank_of_256": 133.1,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.66,
+          2.443
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3148,
+        "tomography_entropy_bits": 5.898,
+        "effective_rank_of_256": 59.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.836,
+          2.475
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5487,
+        "tomography_entropy_bits": 5.116,
+        "effective_rank_of_256": 34.7,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.714,
+          2.545
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_mingru+qbyte",
+    "skipped": "weights not finite (diverged)",
+    "channels": []
+  },
+  {
+    "kind": "swiglu+arch_mingru+qbyte@s0",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0817,
+        "tomography_entropy_bits": 6.074,
+        "effective_rank_of_256": 67.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.859,
+          2.563
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2132,
+        "tomography_entropy_bits": 5.504,
+        "effective_rank_of_256": 45.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.873,
+          2.548
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5738,
+        "tomography_entropy_bits": 5.238,
+        "effective_rank_of_256": 37.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.92,
+          2.574
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_mingru+twist_depth+qbyte+qtwist",
+    "skipped": "weights not finite (diverged)",
+    "channels": []
+  },
+  {
+    "kind": "swiglu+arch_qsann+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0169,
+        "tomography_entropy_bits": 6.485,
+        "effective_rank_of_256": 89.6,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.794,
+          2.492
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3305,
+        "tomography_entropy_bits": 5.303,
+        "effective_rank_of_256": 39.5,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.13,
+          2.65
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5121,
+        "tomography_entropy_bits": 5.165,
+        "effective_rank_of_256": 35.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.041,
+          2.462
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_retnet+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0207,
+        "tomography_entropy_bits": 7.101,
+        "effective_rank_of_256": 137.2,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.686,
+          2.673
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3771,
+        "tomography_entropy_bits": 5.452,
+        "effective_rank_of_256": 43.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.9,
+          2.45
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6303,
+        "tomography_entropy_bits": 5.026,
+        "effective_rank_of_256": 32.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.885,
+          2.562
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_retnet+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0133,
+        "tomography_entropy_bits": 7.131,
+        "effective_rank_of_256": 140.2,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.813,
+          2.69
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2132,
+        "tomography_entropy_bits": 5.907,
+        "effective_rank_of_256": 60.0,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.858,
+          2.504
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4422,
+        "tomography_entropy_bits": 5.116,
+        "effective_rank_of_256": 34.7,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          2.199,
+          2.639
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_rwkv+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0222,
+        "tomography_entropy_bits": 6.551,
+        "effective_rank_of_256": 93.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.808,
+          2.66
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3607,
+        "tomography_entropy_bits": 5.482,
+        "effective_rank_of_256": 44.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.876,
+          2.477
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6185,
+        "tomography_entropy_bits": 5.089,
+        "effective_rank_of_256": 34.0,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.904,
+          2.706
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_rwkv+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0193,
+        "tomography_entropy_bits": 6.513,
+        "effective_rank_of_256": 91.3,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.754,
+          2.561
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2008,
+        "tomography_entropy_bits": 5.809,
+        "effective_rank_of_256": 56.1,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.867,
+          2.441
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.425,
+        "tomography_entropy_bits": 4.752,
+        "effective_rank_of_256": 27.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.99,
+          2.596
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_ttt+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.1116,
+        "tomography_entropy_bits": 5.98,
+        "effective_rank_of_256": 63.1,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.73,
+          2.478
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3291,
+        "tomography_entropy_bits": 5.834,
+        "effective_rank_of_256": 57.1,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.576,
+          2.582
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4922,
+        "tomography_entropy_bits": 4.975,
+        "effective_rank_of_256": 31.4,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.743,
+          2.453
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_ttt+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0697,
+        "tomography_entropy_bits": 6.016,
+        "effective_rank_of_256": 64.7,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.826,
+          2.466
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3012,
+        "tomography_entropy_bits": 5.973,
+        "effective_rank_of_256": 62.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.856,
+          2.483
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5599,
+        "tomography_entropy_bits": 5.503,
+        "effective_rank_of_256": 45.4,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.843,
+          2.405
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_xlstm+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0656,
+        "tomography_entropy_bits": 6.393,
+        "effective_rank_of_256": 84.0,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.616,
+          2.477
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2369,
+        "tomography_entropy_bits": 5.522,
+        "effective_rank_of_256": 45.9,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.873,
+          2.563
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6177,
+        "tomography_entropy_bits": 5.12,
+        "effective_rank_of_256": 34.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.957,
+          2.526
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+arch_xlstm+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0631,
+        "tomography_entropy_bits": 6.164,
+        "effective_rank_of_256": 71.7,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.779,
+          2.527
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3423,
+        "tomography_entropy_bits": 5.567,
+        "effective_rank_of_256": 47.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.815,
+          2.522
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5918,
+        "tomography_entropy_bits": 5.086,
+        "effective_rank_of_256": 34.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.84,
+          2.518
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+define+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0235,
+        "tomography_entropy_bits": 7.061,
+        "effective_rank_of_256": 133.6,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.647,
+          2.456
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3425,
+        "tomography_entropy_bits": 6.088,
+        "effective_rank_of_256": 68.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.855,
+          2.387
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5879,
+        "tomography_entropy_bits": 5.892,
+        "effective_rank_of_256": 59.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.787,
+          2.601
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fmt_cmul+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0272,
+        "tomography_entropy_bits": 6.696,
+        "effective_rank_of_256": 103.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.993,
+          2.669
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.204,
+        "tomography_entropy_bits": 5.768,
+        "effective_rank_of_256": 54.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.946,
+          2.483
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.3006,
+        "tomography_entropy_bits": 5.728,
+        "effective_rank_of_256": 53.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.095,
+          2.617
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fmt_phase+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.086,
+        "tomography_entropy_bits": 6.017,
+        "effective_rank_of_256": 64.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.712,
+          2.621
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2074,
+        "tomography_entropy_bits": 6.016,
+        "effective_rank_of_256": 64.7,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.541,
+          2.508
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.225,
+        "tomography_entropy_bits": 5.867,
+        "effective_rank_of_256": 58.4,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.966,
+          2.603
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fmt_unit+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0238,
+        "tomography_entropy_bits": 6.964,
+        "effective_rank_of_256": 124.8,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.716,
+          2.458
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.314,
+        "tomography_entropy_bits": 5.817,
+        "effective_rank_of_256": 56.4,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.657,
+          2.408
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5288,
+        "tomography_entropy_bits": 5.465,
+        "effective_rank_of_256": 44.2,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.027,
+          2.527
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fmt_vq+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0018,
+        "tomography_entropy_bits": 0.499,
+        "effective_rank_of_256": 1.4,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          2.096,
+          2.193
+        ],
+        "pairs_violating_bell_(max>2)": 3,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.0595,
+        "tomography_entropy_bits": 4.72,
+        "effective_rank_of_256": 26.4,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.88,
+          2.45
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.0658,
+        "tomography_entropy_bits": 4.856,
+        "effective_rank_of_256": 29.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.985,
+          2.648
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fmt_vqn+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0108,
+        "tomography_entropy_bits": 1.583,
+        "effective_rank_of_256": 3.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.087,
+          2.434
+        ],
+        "pairs_violating_bell_(max>2)": 4,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.0167,
+        "tomography_entropy_bits": 4.797,
+        "effective_rank_of_256": 27.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.942,
+          2.596
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.475,
+        "tomography_entropy_bits": 5.58,
+        "effective_rank_of_256": 47.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.005,
+          2.561
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+fold+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0264,
+        "tomography_entropy_bits": 7.012,
+        "effective_rank_of_256": 129.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.734,
+          2.43
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3533,
+        "tomography_entropy_bits": 6.256,
+        "effective_rank_of_256": 76.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.848,
+          2.436
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.516,
+        "tomography_entropy_bits": 6.168,
+        "effective_rank_of_256": 71.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.816,
+          2.539
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+peel+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0302,
+        "tomography_entropy_bits": 7.049,
+        "effective_rank_of_256": 132.4,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.703,
+          2.521
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3438,
+        "tomography_entropy_bits": 6.147,
+        "effective_rank_of_256": 70.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.725,
+          2.462
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5296,
+        "tomography_entropy_bits": 5.88,
+        "effective_rank_of_256": 58.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.008,
+          2.564
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s1",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0289,
+        "tomography_entropy_bits": 6.85,
+        "effective_rank_of_256": 115.4,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.969,
+          2.54
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2986,
+        "tomography_entropy_bits": 5.821,
+        "effective_rank_of_256": 56.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.951,
+          2.543
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4372,
+        "tomography_entropy_bits": 4.845,
+        "effective_rank_of_256": 28.7,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.691,
+          2.426
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s2",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0323,
+        "tomography_entropy_bits": 6.668,
+        "effective_rank_of_256": 101.7,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.73,
+          2.489
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3662,
+        "tomography_entropy_bits": 5.459,
+        "effective_rank_of_256": 44.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.764,
+          2.461
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4467,
+        "tomography_entropy_bits": 5.101,
+        "effective_rank_of_256": 34.3,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.157,
+          2.611
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s3",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0212,
+        "tomography_entropy_bits": 6.935,
+        "effective_rank_of_256": 122.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.882,
+          2.472
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3284,
+        "tomography_entropy_bits": 5.593,
+        "effective_rank_of_256": 48.3,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.795,
+          2.652
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5929,
+        "tomography_entropy_bits": 5.173,
+        "effective_rank_of_256": 36.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.851,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s4",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0226,
+        "tomography_entropy_bits": 6.79,
+        "effective_rank_of_256": 110.7,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.982,
+          2.606
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.4043,
+        "tomography_entropy_bits": 5.341,
+        "effective_rank_of_256": 40.5,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.986,
+          2.603
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4158,
+        "tomography_entropy_bits": 5.357,
+        "effective_rank_of_256": 41.0,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          2.137,
+          2.617
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s5",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0798,
+        "tomography_entropy_bits": 5.778,
+        "effective_rank_of_256": 54.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.926,
+          2.592
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2026,
+        "tomography_entropy_bits": 6.092,
+        "effective_rank_of_256": 68.2,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.976,
+          2.51
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.4453,
+        "tomography_entropy_bits": 4.95,
+        "effective_rank_of_256": 30.9,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.152,
+          2.699
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s6",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0695,
+        "tomography_entropy_bits": 6.07,
+        "effective_rank_of_256": 67.2,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.871,
+          2.502
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.1796,
+        "tomography_entropy_bits": 6.071,
+        "effective_rank_of_256": 67.2,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          2.014,
+          2.678
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5154,
+        "tomography_entropy_bits": 5.188,
+        "effective_rank_of_256": 36.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.93,
+          2.553
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte@s7",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0237,
+        "tomography_entropy_bits": 7.052,
+        "effective_rank_of_256": 132.7,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.819,
+          2.606
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2385,
+        "tomography_entropy_bits": 5.61,
+        "effective_rank_of_256": 48.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.739,
+          2.291
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.3927,
+        "tomography_entropy_bits": 5.03,
+        "effective_rank_of_256": 32.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.978,
+          2.616
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+q4",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.006,
+        "tomography_entropy_bits": 7.503,
+        "effective_rank_of_256": 181.3,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.301,
+          2.146
+        ],
+        "pairs_violating_bell_(max>2)": 2,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.0197,
+        "tomography_entropy_bits": 7.507,
+        "effective_rank_of_256": 181.9,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.428,
+          2.248
+        ],
+        "pairs_violating_bell_(max>2)": 3,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.038,
+        "tomography_entropy_bits": 7.456,
+        "effective_rank_of_256": 175.6,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.505,
+          2.109
+        ],
+        "pairs_violating_bell_(max>2)": 2,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+q4+qhalf",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0199,
+        "tomography_entropy_bits": 7.766,
+        "effective_rank_of_256": 217.7,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.262,
+          1.906
+        ],
+        "pairs_violating_bell_(max>2)": 0,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.5157,
+        "tomography_entropy_bits": 7.276,
+        "effective_rank_of_256": 155.0,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.389,
+          2.085
+        ],
+        "pairs_violating_bell_(max>2)": 2,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.7018,
+        "tomography_entropy_bits": 6.978,
+        "effective_rank_of_256": 126.1,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.616,
+          2.298
+        ],
+        "pairs_violating_bell_(max>2)": 2,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0103,
+        "tomography_entropy_bits": 7.363,
+        "effective_rank_of_256": 164.6,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.576,
+          2.2
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.0874,
+        "tomography_entropy_bits": 6.865,
+        "effective_rank_of_256": 116.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.509,
+          2.477
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.601,
+        "tomography_entropy_bits": 5.647,
+        "effective_rank_of_256": 50.1,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.779,
+          2.42
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s1",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0118,
+        "tomography_entropy_bits": 7.179,
+        "effective_rank_of_256": 144.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.568,
+          2.316
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2912,
+        "tomography_entropy_bits": 6.082,
+        "effective_rank_of_256": 67.7,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.714,
+          2.288
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.2328,
+        "tomography_entropy_bits": 6.142,
+        "effective_rank_of_256": 70.6,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.603,
+          2.294
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s2",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.005,
+        "tomography_entropy_bits": 7.2,
+        "effective_rank_of_256": 147.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.512,
+          2.269
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.0797,
+        "tomography_entropy_bits": 6.762,
+        "effective_rank_of_256": 108.5,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.52,
+          2.447
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.2576,
+        "tomography_entropy_bits": 5.727,
+        "effective_rank_of_256": 53.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.961,
+          2.352
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s3",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0097,
+        "tomography_entropy_bits": 7.179,
+        "effective_rank_of_256": 144.9,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.485,
+          2.237
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.29,
+        "tomography_entropy_bits": 6.257,
+        "effective_rank_of_256": 76.5,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.719,
+          2.312
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6561,
+        "tomography_entropy_bits": 5.445,
+        "effective_rank_of_256": 43.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.84,
+          2.501
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s4",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0112,
+        "tomography_entropy_bits": 7.322,
+        "effective_rank_of_256": 160.1,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.544,
+          2.334
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.0917,
+        "tomography_entropy_bits": 6.691,
+        "effective_rank_of_256": 103.3,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.601,
+          2.362
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5873,
+        "tomography_entropy_bits": 5.815,
+        "effective_rank_of_256": 56.3,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.584,
+          2.37
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s5",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0018,
+        "tomography_entropy_bits": 7.156,
+        "effective_rank_of_256": 142.6,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.497,
+          2.307
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3513,
+        "tomography_entropy_bits": 6.032,
+        "effective_rank_of_256": 65.4,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.561,
+          2.276
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6421,
+        "tomography_entropy_bits": 5.432,
+        "effective_rank_of_256": 43.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.882,
+          2.389
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s6",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0354,
+        "tomography_entropy_bits": 6.751,
+        "effective_rank_of_256": 107.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.872,
+          2.536
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.0718,
+        "tomography_entropy_bits": 6.932,
+        "effective_rank_of_256": 122.1,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.582,
+          2.446
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5248,
+        "tomography_entropy_bits": 5.542,
+        "effective_rank_of_256": 46.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.727,
+          2.357
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qab@s7",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0382,
+        "tomography_entropy_bits": 6.728,
+        "effective_rank_of_256": 106.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.819,
+          2.507
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.0796,
+        "tomography_entropy_bits": 6.998,
+        "effective_rank_of_256": 127.8,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.729,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.2837,
+        "tomography_entropy_bits": 5.951,
+        "effective_rank_of_256": 61.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.721,
+          2.387
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qblur",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0629,
+        "tomography_entropy_bits": 6.501,
+        "effective_rank_of_256": 90.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.746,
+          2.473
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3592,
+        "tomography_entropy_bits": 5.352,
+        "effective_rank_of_256": 40.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.827,
+          2.579
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6061,
+        "tomography_entropy_bits": 5.237,
+        "effective_rank_of_256": 37.7,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.854,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qdefine",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0465,
+        "tomography_entropy_bits": 7.051,
+        "effective_rank_of_256": 132.6,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.638,
+          2.423
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.384,
+        "tomography_entropy_bits": 6.883,
+        "effective_rank_of_256": 118.1,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.886,
+          2.566
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6077,
+        "tomography_entropy_bits": 6.437,
+        "effective_rank_of_256": 86.7,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.698,
+          2.37
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qfault",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0639,
+        "tomography_entropy_bits": 6.289,
+        "effective_rank_of_256": 78.2,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.855,
+          2.617
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3685,
+        "tomography_entropy_bits": 6.377,
+        "effective_rank_of_256": 83.1,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.935,
+          2.579
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5922,
+        "tomography_entropy_bits": 5.953,
+        "effective_rank_of_256": 62.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.696,
+          2.579
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qgb",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": false
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3091,
+        "tomography_entropy_bits": 6.331,
+        "effective_rank_of_256": 80.5,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.1,
+          2.557
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5474,
+        "tomography_entropy_bits": 6.054,
+        "effective_rank_of_256": 66.5,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          2.004,
+          2.576
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qgb+qlink",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": false
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3654,
+        "tomography_entropy_bits": 6.13,
+        "effective_rank_of_256": 70.0,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.821,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5626,
+        "tomography_entropy_bits": 5.954,
+        "effective_rank_of_256": 62.0,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.892,
+          2.376
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qgrover",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0147,
+        "tomography_entropy_bits": 7.037,
+        "effective_rank_of_256": 131.3,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.571,
+          2.348
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.1396,
+        "tomography_entropy_bits": 6.499,
+        "effective_rank_of_256": 90.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.759,
+          2.492
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5587,
+        "tomography_entropy_bits": 5.966,
+        "effective_rank_of_256": 62.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.465,
+          2.16
+        ],
+        "pairs_violating_bell_(max>2)": 3,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qhalf",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0562,
+        "tomography_entropy_bits": 7.102,
+        "effective_rank_of_256": 137.3,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.794,
+          2.609
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.37,
+        "tomography_entropy_bits": 6.118,
+        "effective_rank_of_256": 69.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.876,
+          2.43
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5933,
+        "tomography_entropy_bits": 6.369,
+        "effective_rank_of_256": 82.6,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.531,
+          2.316
+        ],
+        "pairs_violating_bell_(max>2)": 4,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qlink",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.001,
+        "tomography_entropy_bits": 6.973,
+        "effective_rank_of_256": 125.7,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.714,
+          2.516
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.4423,
+        "tomography_entropy_bits": 6.489,
+        "effective_rank_of_256": 89.8,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.548,
+          2.469
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6421,
+        "tomography_entropy_bits": 5.901,
+        "effective_rank_of_256": 59.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.982,
+          2.441
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0557,
+        "tomography_entropy_bits": 6.437,
+        "effective_rank_of_256": 86.6,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.805,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3802,
+        "tomography_entropy_bits": 5.335,
+        "effective_rank_of_256": 40.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.978,
+          2.568
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5788,
+        "tomography_entropy_bits": 5.203,
+        "effective_rank_of_256": 36.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.779,
+          2.366
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s1",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0576,
+        "tomography_entropy_bits": 6.676,
+        "effective_rank_of_256": 102.3,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.716,
+          2.425
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2474,
+        "tomography_entropy_bits": 6.256,
+        "effective_rank_of_256": 76.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.791,
+          2.443
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5358,
+        "tomography_entropy_bits": 5.314,
+        "effective_rank_of_256": 39.8,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          2.119,
+          2.619
+        ],
+        "pairs_violating_bell_(max>2)": 4,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s2",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0528,
+        "tomography_entropy_bits": 6.893,
+        "effective_rank_of_256": 118.8,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.803,
+          2.402
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3148,
+        "tomography_entropy_bits": 5.838,
+        "effective_rank_of_256": 57.2,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.967,
+          2.635
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5405,
+        "tomography_entropy_bits": 5.022,
+        "effective_rank_of_256": 32.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.919,
+          2.484
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s3",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0541,
+        "tomography_entropy_bits": 6.695,
+        "effective_rank_of_256": 103.6,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          2.119,
+          2.65
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3502,
+        "tomography_entropy_bits": 5.676,
+        "effective_rank_of_256": 51.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.047,
+          2.681
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5236,
+        "tomography_entropy_bits": 5.315,
+        "effective_rank_of_256": 39.8,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.592,
+          2.472
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s4",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0915,
+        "tomography_entropy_bits": 6.302,
+        "effective_rank_of_256": 78.9,
+        "chsh_best_pair": "2-3",
+        "chsh_best_mean_max": [
+          1.799,
+          2.42
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3858,
+        "tomography_entropy_bits": 5.719,
+        "effective_rank_of_256": 52.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.237,
+          2.777
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5238,
+        "tomography_entropy_bits": 5.279,
+        "effective_rank_of_256": 38.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.889,
+          2.645
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s5",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0815,
+        "tomography_entropy_bits": 6.067,
+        "effective_rank_of_256": 67.0,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.776,
+          2.545
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.312,
+        "tomography_entropy_bits": 5.916,
+        "effective_rank_of_256": 60.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.725,
+          2.441
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5453,
+        "tomography_entropy_bits": 5.429,
+        "effective_rank_of_256": 43.1,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.96,
+          2.481
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s6",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0645,
+        "tomography_entropy_bits": 6.646,
+        "effective_rank_of_256": 100.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.901,
+          2.473
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": -0.2983,
+        "tomography_entropy_bits": 5.938,
+        "effective_rank_of_256": 61.3,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.9,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6074,
+        "tomography_entropy_bits": 5.568,
+        "effective_rank_of_256": 47.4,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.956,
+          2.532
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qmeta@s7",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0685,
+        "tomography_entropy_bits": 6.122,
+        "effective_rank_of_256": 69.7,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.896,
+          2.429
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3942,
+        "tomography_entropy_bits": 5.509,
+        "effective_rank_of_256": 45.5,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          2.109,
+          2.588
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "1.1e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": -0.5139,
+        "tomography_entropy_bits": 5.194,
+        "effective_rank_of_256": 36.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.951,
+          2.519
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "1.1e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qpeel",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0805,
+        "tomography_entropy_bits": 7.243,
+        "effective_rank_of_256": 151.5,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.634,
+          2.404
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.4992,
+        "tomography_entropy_bits": 6.941,
+        "effective_rank_of_256": 122.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.589,
+          2.684
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6642,
+        "tomography_entropy_bits": 6.505,
+        "effective_rank_of_256": 90.8,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.999,
+          2.714
+        ],
+        "pairs_violating_bell_(max>2)": 4,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qqft",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": 0.0158,
+        "tomography_entropy_bits": 7.036,
+        "effective_rank_of_256": 131.2,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.637,
+          2.456
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2989,
+        "tomography_entropy_bits": 5.807,
+        "effective_rank_of_256": 56.0,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.602,
+          2.129
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6023,
+        "tomography_entropy_bits": 5.165,
+        "effective_rank_of_256": 35.9,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.827,
+          2.391
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qwrap",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0615,
+        "tomography_entropy_bits": 7.185,
+        "effective_rank_of_256": 145.5,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.693,
+          2.387
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3798,
+        "tomography_entropy_bits": 6.413,
+        "effective_rank_of_256": 85.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.854,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6042,
+        "tomography_entropy_bits": 6.37,
+        "effective_rank_of_256": 82.7,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.814,
+          2.519
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "2.2e-16"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+qbyte+qzeno",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0655,
+        "tomography_entropy_bits": 6.884,
+        "effective_rank_of_256": 118.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.759,
+          2.512
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3511,
+        "tomography_entropy_bits": 6.545,
+        "effective_rank_of_256": 93.4,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.724,
+          2.49
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6276,
+        "tomography_entropy_bits": 6.549,
+        "effective_rank_of_256": 93.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.64,
+          2.477
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+ripple+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0294,
+        "tomography_entropy_bits": 6.858,
+        "effective_rank_of_256": 116.0,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.995,
+          2.554
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3295,
+        "tomography_entropy_bits": 6.375,
+        "effective_rank_of_256": 83.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.729,
+          2.616
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5586,
+        "tomography_entropy_bits": 5.853,
+        "effective_rank_of_256": 57.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.737,
+          2.515
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+shadow+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.025,
+        "tomography_entropy_bits": 7.048,
+        "effective_rank_of_256": 132.4,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.69,
+          2.416
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3412,
+        "tomography_entropy_bits": 6.228,
+        "effective_rank_of_256": 75.0,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.884,
+          2.552
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5458,
+        "tomography_entropy_bits": 5.885,
+        "effective_rank_of_256": 59.1,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.984,
+          2.703
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+shatter+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0142,
+        "tomography_entropy_bits": 7.131,
+        "effective_rank_of_256": 140.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.595,
+          2.409
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2774,
+        "tomography_entropy_bits": 6.472,
+        "effective_rank_of_256": 88.8,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.813,
+          2.474
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.4175,
+        "tomography_entropy_bits": 5.995,
+        "effective_rank_of_256": 63.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.903,
+          2.585
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+thick+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0298,
+        "tomography_entropy_bits": 6.978,
+        "effective_rank_of_256": 126.1,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.809,
+          2.491
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3469,
+        "tomography_entropy_bits": 6.361,
+        "effective_rank_of_256": 82.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.915,
+          2.625
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5653,
+        "tomography_entropy_bits": 5.862,
+        "effective_rank_of_256": 58.2,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.059,
+          2.66
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+twist_depth+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0203,
+        "tomography_entropy_bits": 7.16,
+        "effective_rank_of_256": 143.0,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.551,
+          2.541
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3462,
+        "tomography_entropy_bits": 6.355,
+        "effective_rank_of_256": 81.9,
+        "chsh_best_pair": "0-7",
+        "chsh_best_mean_max": [
+          1.761,
+          2.429
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5503,
+        "tomography_entropy_bits": 5.803,
+        "effective_rank_of_256": 55.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.935,
+          2.544
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+twist_depth+qbyte+qtwist",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0217,
+        "tomography_entropy_bits": 6.975,
+        "effective_rank_of_256": 125.8,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.81,
+          2.411
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3613,
+        "tomography_entropy_bits": 6.073,
+        "effective_rank_of_256": 67.3,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.728,
+          2.65
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5876,
+        "tomography_entropy_bits": 6.146,
+        "effective_rank_of_256": 70.8,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.739,
+          2.453
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+twist_depth+qbyte+qtwist+qab",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0116,
+        "tomography_entropy_bits": 7.282,
+        "effective_rank_of_256": 155.6,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.591,
+          2.319
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.2942,
+        "tomography_entropy_bits": 6.176,
+        "effective_rank_of_256": 72.3,
+        "chsh_best_pair": "0-1",
+        "chsh_best_mean_max": [
+          1.736,
+          2.462
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6091,
+        "tomography_entropy_bits": 5.713,
+        "effective_rank_of_256": 52.4,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.846,
+          2.329
+        ],
+        "pairs_violating_bell_(max>2)": 5,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+twist_depth+qbyte+qtwist+qblur",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0735,
+        "tomography_entropy_bits": 6.273,
+        "effective_rank_of_256": 77.3,
+        "chsh_best_pair": "4-5",
+        "chsh_best_mean_max": [
+          1.915,
+          2.576
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3848,
+        "tomography_entropy_bits": 5.863,
+        "effective_rank_of_256": 58.2,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          2.005,
+          2.605
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5392,
+        "tomography_entropy_bits": 5.334,
+        "effective_rank_of_256": 40.3,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.743,
+          2.433
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+twist_depth+qbyte+qtwist+qfault",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0635,
+        "tomography_entropy_bits": 6.724,
+        "effective_rank_of_256": 105.7,
+        "chsh_best_pair": "3-4",
+        "chsh_best_mean_max": [
+          1.85,
+          2.463
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.3854,
+        "tomography_entropy_bits": 6.138,
+        "effective_rank_of_256": 70.4,
+        "chsh_best_pair": "5-6",
+        "chsh_best_mean_max": [
+          1.829,
+          2.424
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.5489,
+        "tomography_entropy_bits": 6.054,
+        "effective_rank_of_256": 66.5,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.74,
+          2.502
+        ],
+        "pairs_violating_bell_(max>2)": 6,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  },
+  {
+    "kind": "swiglu+wrap+qbyte",
+    "channels": [
+      {
+        "channel": "R",
+        "quantum": true,
+        "gate": -0.0476,
+        "tomography_entropy_bits": 6.957,
+        "effective_rank_of_256": 124.2,
+        "chsh_best_pair": "6-7",
+        "chsh_best_mean_max": [
+          1.817,
+          2.658
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "G",
+        "quantum": true,
+        "gate": 0.4048,
+        "tomography_entropy_bits": 6.252,
+        "effective_rank_of_256": 76.2,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          1.909,
+          2.621
+        ],
+        "pairs_violating_bell_(max>2)": 8,
+        "no_signalling_largest_change": "0.0e+00"
+      },
+      {
+        "channel": "B",
+        "quantum": true,
+        "gate": 0.6378,
+        "tomography_entropy_bits": 5.945,
+        "effective_rank_of_256": 61.6,
+        "chsh_best_pair": "1-2",
+        "chsh_best_mean_max": [
+          2.076,
+          2.649
+        ],
+        "pairs_violating_bell_(max>2)": 7,
+        "no_signalling_largest_change": "0.0e+00"
+      }
+    ]
+  }
+]

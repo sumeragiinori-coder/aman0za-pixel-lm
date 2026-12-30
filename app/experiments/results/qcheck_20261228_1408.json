@@ -1,0 +1,22 @@
+[
+ {
+  "kind": "swiglu+fmt_vqn",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+fmt_vqn+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.2226885540384468e-06,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 3.0
+ }
+]

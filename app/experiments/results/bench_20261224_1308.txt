@@ -1,0 +1,13 @@
+=== 2026-12-24 13:08  GPU: 6713 MiB, 16 %
+--- ideas 89 / 90: qbyte head (first layer product state, no recomputation)
+swiglu+qbyte             night 269 ms x1.00 1.10 GB dgrad 0e+00 | first 244 ms x1.10 1.10 GB dgrad 1e-06 | norecomp 154 ms x1.74 1.77 GB dgrad 4e-07 | both 144 ms x1.86 1.67 GB dgrad 2e-06
+swiglu+qbyte+q4          night 540 ms x1.00 1.18 GB dgrad 0e+00 | first 539 ms x1.00 1.18 GB dgrad 2e-07 | norecomp 386 ms x1.40 2.27 GB dgrad 5e-07 | both 379 ms x1.43 2.16 GB dgrad 9e-07
+swiglu+qbyte+qqft        night 250 ms x1.00 1.12 GB dgrad 0e+00 | first 235 ms x1.07 1.12 GB dgrad 2e-06 | norecomp 159 ms x1.57 1.79 GB dgrad 5e-07 | both 145 ms x1.72 1.69 GB dgrad 1e-06
+swiglu+qbyte+qhalf       night 331 ms x1.00 1.47 GB dgrad 0e+00 | first 288 ms x1.15 1.46 GB dgrad 1e-06 | norecomp 285 ms x1.16 1.50 GB dgrad 0e+00 | both 269 ms x1.23 1.50 GB dgrad 1e-06
+--- ideas 87 / 88: quantum mixers (qffn kron, qsann lite, qrnn scan)
+swiglu+arch_qsann+qbyte          457 ->     607 ms  x0.75  dloss 1.4e-06  dgrad(rel) 7.3e-04  {'QSANN': 'lite'}
+swiglu+arch_qrnn+qbyte         23130 ->   74416 ms  x0.31  dloss 5.2e-05  dgrad(rel) 5.2e-01  {'QRNN': 'scan'}
+swiglu+arch_qsann+qbyte          350 ->     382 ms  x0.92  dloss 4.3e-06  dgrad(rel) 8.4e-04  {'QSANN': 'lite2'}
+--- idea 91: the three colour heads as one batch
+3 heads, 8192 pixels, forward+backward: one by one 76 ms, one batch 68 ms (x1.12)
+=== done 2026-12-24 13:52

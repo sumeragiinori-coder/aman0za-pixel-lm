@@ -1,0 +1,509 @@
+{
+ "args": {
+  "models": [
+   "../models/_exp/swiglu_qbyte@s1.pt",
+   "../models/_exp/swiglu_qbyte@s2.pt",
+   "../models/_exp/swiglu_qbyte@s3.pt",
+   "../models/_exp/swiglu_qbyte@s4.pt",
+   "../models/_exp/swiglu_qbyte@s5.pt",
+   "../models/_exp/swiglu_qbyte@s6.pt",
+   "../models/_exp/swiglu_qbyte@s7.pt",
+   "../models/_exp/swiglu_arch_griffin_qbyte.pt",
+   "../models/_exp/swiglu_arch_mamba2_qbyte.pt",
+   "../models/_exp/swiglu_arch_rwkv_qbyte.pt",
+   "../models/_exp/swiglu_arch_xlstm_qbyte.pt",
+   "../models/_exp/swiglu_arch_retnet_qbyte.pt",
+   "../models/_exp/swiglu_arch_ttt_qbyte.pt",
+   "../models/_exp/swiglu_arch_qsann_qbyte.pt",
+   "../models/_exp/swiglu_arch_fnet_qbyte.pt"
+  ],
+  "dist": "16,64,192,448",
+  "trials": 64,
+  "seed": 0,
+  "dataset": "main",
+  "target": "phrase",
+  "out": "experiments/results/recall_20261228_memo1.json"
+ },
+ "results": [
+  {
+   "model": "swiglu_qbyte@s1.pt",
+   "kind": "swiglu+qbyte@s1",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.13311030713551825,
+     "se": 0.019609587786674734,
+     "positive": 59,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07503149049818353,
+     "se": 0.010156336986616329,
+     "positive": 62,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.019147965218389545,
+     "se": 0.00392971609879511,
+     "positive": 54,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.012433427968704976,
+     "se": 0.002487064979781892,
+     "positive": 55,
+     "trials": 64
+    }
+   },
+   "seconds": 44.5
+  },
+  {
+   "model": "swiglu_qbyte@s2.pt",
+   "kind": "swiglu+qbyte@s2",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.197134533781855,
+     "se": 0.030526447936139303,
+     "positive": 61,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.09947705343447362,
+     "se": 0.014148430633015222,
+     "positive": 63,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.02388332880917384,
+     "se": 0.004048939326949615,
+     "positive": 60,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.013723459755718464,
+     "se": 0.003444942290419504,
+     "positive": 60,
+     "trials": 64
+    }
+   },
+   "seconds": 44.7
+  },
+  {
+   "model": "swiglu_qbyte@s3.pt",
+   "kind": "swiglu+qbyte@s3",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.18213355330516606,
+     "se": 0.030900598306141436,
+     "positive": 59,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07918682244471607,
+     "se": 0.009397652252129012,
+     "positive": 63,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.019191600441588158,
+     "se": 0.0023996419968319283,
+     "positive": 60,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.012861759494172783,
+     "se": 0.0031145227045919657,
+     "positive": 56,
+     "trials": 64
+    }
+   },
+   "seconds": 39.2
+  },
+  {
+   "model": "swiglu_qbyte@s4.pt",
+   "kind": "swiglu+qbyte@s4",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.16471196202866756,
+     "se": 0.02608943062647291,
+     "positive": 59,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07882329411645483,
+     "se": 0.01462198290655025,
+     "positive": 61,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.019768717786076376,
+     "se": 0.0030823469739797234,
+     "positive": 60,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.015883981730073993,
+     "se": 0.0035213945883188357,
+     "positive": 61,
+     "trials": 64
+    }
+   },
+   "seconds": 36.5
+  },
+  {
+   "model": "swiglu_qbyte@s5.pt",
+   "kind": "swiglu+qbyte@s5",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.1628073065713259,
+     "se": 0.022204338849141587,
+     "positive": 60,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.06930854206349427,
+     "se": 0.009766291107495486,
+     "positive": 62,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.02192680177199456,
+     "se": 0.003762593906156768,
+     "positive": 56,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.015966658358632972,
+     "se": 0.004281085344461613,
+     "positive": 61,
+     "trials": 64
+    }
+   },
+   "seconds": 35.7
+  },
+  {
+   "model": "swiglu_qbyte@s6.pt",
+   "kind": "swiglu+qbyte@s6",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.16657241794473748,
+     "se": 0.028481470116721315,
+     "positive": 61,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.08887594878227793,
+     "se": 0.014964289886748307,
+     "positive": 61,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.015387908522575947,
+     "se": 0.0029592881683144943,
+     "positive": 56,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.014252805559893418,
+     "se": 0.004035622439240151,
+     "positive": 60,
+     "trials": 64
+    }
+   },
+   "seconds": 35.0
+  },
+  {
+   "model": "swiglu_qbyte@s7.pt",
+   "kind": "swiglu+qbyte@s7",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.16395195188390232,
+     "se": 0.02198011724248498,
+     "positive": 60,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07797401691420508,
+     "se": 0.00875853249088981,
+     "positive": 62,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.020023156712726687,
+     "se": 0.003755087474053513,
+     "positive": 59,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.016102044310645207,
+     "se": 0.0037013168434692203,
+     "positive": 60,
+     "trials": 64
+    }
+   },
+   "seconds": 37.5
+  },
+  {
+   "model": "swiglu_arch_griffin_qbyte.pt",
+   "kind": "swiglu+arch_griffin+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.09645579255471845,
+     "se": 0.01584261889996719,
+     "positive": 54,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.032363488322736514,
+     "se": 0.00513291451948306,
+     "positive": 57,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.0053240051164948204,
+     "se": 0.0009252926325700802,
+     "positive": 55,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.000642540619768029,
+     "se": 0.00013827331010762261,
+     "positive": 52,
+     "trials": 64
+    }
+   },
+   "seconds": 39.3
+  },
+  {
+   "model": "swiglu_arch_mamba2_qbyte.pt",
+   "kind": "swiglu+arch_mamba2+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.09298545272681334,
+     "se": 0.016555057976783784,
+     "positive": 56,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.0404998598916823,
+     "se": 0.007020533107959883,
+     "positive": 57,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.0029682606637713507,
+     "se": 0.0005672844153779816,
+     "positive": 54,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.0005099849916155065,
+     "se": 0.0003316735062015771,
+     "positive": 48,
+     "trials": 64
+    }
+   },
+   "seconds": 38.6
+  },
+  {
+   "model": "swiglu_arch_rwkv_qbyte.pt",
+   "kind": "swiglu+arch_rwkv+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.15052290291320797,
+     "se": 0.016886279143987926,
+     "positive": 61,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.049715567705153896,
+     "se": 0.006475969752532461,
+     "positive": 59,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.010738056586860906,
+     "se": 0.001295684736430431,
+     "positive": 61,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.0009517089942120433,
+     "se": 0.00018236350206839007,
+     "positive": 60,
+     "trials": 64
+    }
+   },
+   "seconds": 48.3
+  },
+  {
+   "model": "swiglu_arch_xlstm_qbyte.pt",
+   "kind": "swiglu+arch_xlstm+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.18131972468321095,
+     "se": 0.025557215476198932,
+     "positive": 63,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07036475201593692,
+     "se": 0.010095512483187522,
+     "positive": 59,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.019256948474458146,
+     "se": 0.002831733809605699,
+     "positive": 60,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.002741371208006091,
+     "se": 0.0005579911641105757,
+     "positive": 59,
+     "trials": 64
+    }
+   },
+   "seconds": 42.7
+  },
+  {
+   "model": "swiglu_arch_retnet_qbyte.pt",
+   "kind": "swiglu+arch_retnet+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.1317456140520062,
+     "se": 0.023538693588199218,
+     "positive": 53,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.05137337834477236,
+     "se": 0.00886105795374542,
+     "positive": 58,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.012256314054219924,
+     "se": 0.0020352149466083117,
+     "positive": 53,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.004524230029982675,
+     "se": 0.0007937789988609426,
+     "positive": 50,
+     "trials": 64
+    }
+   },
+   "seconds": 37.8
+  },
+  {
+   "model": "swiglu_arch_ttt_qbyte.pt",
+   "kind": "swiglu+arch_ttt+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.12679202463149392,
+     "se": 0.020261650413832426,
+     "positive": 56,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.07465291234435734,
+     "se": 0.010000288261798777,
+     "positive": 59,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.031075346329460844,
+     "se": 0.004547996353932665,
+     "positive": 56,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.01957803538096842,
+     "se": 0.005199781536239878,
+     "positive": 53,
+     "trials": 64
+    }
+   },
+   "seconds": 43.1
+  },
+  {
+   "model": "swiglu_arch_qsann_qbyte.pt",
+   "kind": "swiglu+arch_qsann+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.17042193114767445,
+     "se": 0.03185893094279118,
+     "positive": 59,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.09526411536158882,
+     "se": 0.024425518489396073,
+     "positive": 57,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.044793013091435574,
+     "se": 0.011355071635294206,
+     "positive": 53,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": 0.028318305217816565,
+     "se": 0.010451471525018434,
+     "positive": 44,
+     "trials": 64
+    }
+   },
+   "seconds": 70.0
+  },
+  {
+   "model": "swiglu_arch_fnet_qbyte.pt",
+   "kind": "swiglu+arch_fnet+qbyte",
+   "seed": 0,
+   "by_distance": {
+    "16": {
+     "gain_bits": 0.029841732241809898,
+     "se": 0.005881762289104801,
+     "positive": 46,
+     "trials": 64
+    },
+    "64": {
+     "gain_bits": 0.010576058335049408,
+     "se": 0.00403783936544888,
+     "positive": 41,
+     "trials": 64
+    },
+    "192": {
+     "gain_bits": 0.0009476485913143401,
+     "se": 0.0025051802652621795,
+     "positive": 37,
+     "trials": 64
+    },
+    "448": {
+     "gain_bits": -0.009828277097290625,
+     "se": 0.002841083768152283,
+     "positive": 23,
+     "trials": 64
+    }
+   },
+   "seconds": 34.2
+  }
+ ]
+}

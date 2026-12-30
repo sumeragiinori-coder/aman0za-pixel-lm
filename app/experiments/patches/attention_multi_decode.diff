@@ -1,0 +1,29 @@
+diff --git a/app/pixellm/model.py "b/app/pixellm/model.py"
+index 33b4502..3527344 100644
+--- a/app/pixellm/model.py
++++ "b/app/pixellm/model.py"
+@@ -103,10 +103,20 @@ class Attention(nn.Module):
+                 k = torch.cat([cache["k"], k], dim=2)
+                 v = torch.cat([cache["v"], v], dim=2)
+             cache["k"], cache["v"] = k, v
+-        causal = T > 1  # single-step decode attends to the whole cache
+-        y = F.scaled_dot_product_attention(
+-            q, k, v, is_causal=causal,
+-            dropout_p=self.dropout if self.training else 0.0)
++        S = k.shape[2]
++        if T > 1 and S > T:
++            # several new positions after a cache: SDPA's is_causal aligns its triangle to the
++            # top-left of the longer key axis, so give the offset mask explicitly
++            # (training and the prefix call keep S == T and the old is_causal path)
++            mask = torch.arange(S, device=q.device)[None] <= (S - T + torch.arange(T, device=q.device))[:, None]
++            y = F.scaled_dot_product_attention(
++                q, k, v, attn_mask=mask,
++                dropout_p=self.dropout if self.training else 0.0)
++        else:
++            causal = T > 1  # single-step decode attends to the whole cache
++            y = F.scaled_dot_product_attention(
++                q, k, v, is_causal=causal,
++                dropout_p=self.dropout if self.training else 0.0)
+         return self.o(y.transpose(1, 2).reshape(B, T, C))
+ 
+ 

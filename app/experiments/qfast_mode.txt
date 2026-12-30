@@ -1,0 +1,5 @@
+kron4
+q4=kron
+expm=auto
+mix=kron
+recompute=off

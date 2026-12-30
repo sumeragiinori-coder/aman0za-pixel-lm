@@ -1,0 +1,1020 @@
+{
+  "added": [
+    {
+      "kind": "blend+hue+twist_depth@s1",
+      "why": "step S: seed check of good classical kind blend+hue+twist_depth (1.9289)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "blend+hue+twist_depth@s2",
+      "why": "step S: seed check of good classical kind blend+hue+twist_depth (1.9289)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "blend+twist_angle+twist_depth@s1",
+      "why": "step S: seed check of good classical kind blend+twist_angle+twist_depth (1.9306)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "blend+twist_angle+twist_depth@s2",
+      "why": "step S: seed check of good classical kind blend+twist_angle+twist_depth (1.9306)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "blend+twist_angle@s1",
+      "why": "step S: seed check of good classical kind blend+twist_angle (1.9400)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "blend+twist_angle@s2",
+      "why": "step S: seed check of good classical kind blend+twist_angle (1.9400)",
+      "time": "2026-12-11 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-12 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 02:23"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 03:04"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-13 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-14 22:50"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-15 13:13"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+tunnel+twist_depth@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_depth+tunnel (1.7623)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+qwalk@s1",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+qwalk@s2",
+      "why": "step S: seed check of good classical kind swiglu+qwalk (1.7651)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+tunnel@s1",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+tunnel@s2",
+      "why": "step S: seed check of good classical kind swiglu+tunnel (1.7668)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+ripplecone@s1",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+ripplecone@s2",
+      "why": "step S: seed check of good classical kind swiglu+ripplecone (1.7944)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+diffattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+diffattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+diffattn (1.7990)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+qec@s1",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+qec@s2",
+      "why": "step S: seed check of good classical kind swiglu+qec (1.8021)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+twist_pe@s1",
+      "why": "step S: seed check of good classical kind swiglu+twist_pe (1.8054)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+twist_pe@s2",
+      "why": "step S: seed check of good classical kind swiglu+twist_pe (1.8054)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+epr@s1",
+      "why": "step S: seed check of good classical kind swiglu+epr (1.8092)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+epr@s2",
+      "why": "step S: seed check of good classical kind swiglu+epr (1.8092)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+kick@s1",
+      "why": "step S: seed check of good classical kind swiglu+kick (1.8110)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+kick@s2",
+      "why": "step S: seed check of good classical kind swiglu+kick (1.8110)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+thickq@s1",
+      "why": "step S: seed check of good classical kind swiglu+thickq (1.8110)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+thickq@s2",
+      "why": "step S: seed check of good classical kind swiglu+thickq (1.8110)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+bornattn@s1",
+      "why": "step S: seed check of good classical kind swiglu+bornattn (1.8111)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+bornattn@s2",
+      "why": "step S: seed check of good classical kind swiglu+bornattn (1.8111)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+midobs@s1",
+      "why": "step S: seed check of good classical kind swiglu+midobs (1.8125)",
+      "time": "2026-12-15 13:14"
+    },
+    {
+      "kind": "swiglu+midobs@s2",
+      "why": "step S: seed check of good classical kind swiglu+midobs (1.8125)",
+      "time": "2026-12-15 13:14"
+    }
+  ],
+  "runs": [
+    {
+      "time": "2026-12-11 01:20",
+      "added": 0,
+      "left_before": 116,
+      "good": [
+        "swiglu+twist_depth",
+        "swiglu+twist_angle",
+        "blend+twist_depth",
+        "blend+hue+twist_depth",
+        "blend+twist_angle+twist_depth",
+        "blend+twist_angle"
+      ]
+    },
+    {
+      "time": "2026-12-11 22:50",
+      "added": 0,
+      "left_before": 130,
+      "good": [
+        "swiglu+twist_depth",
+        "swiglu+twist_angle",
+        "swiglu+qbyte+qhalf",
+        "swiglu+qbyte+qzeno",
+        "blend+twist_depth",
+        "blend+hue+twist_depth",
+        "blend+twist_angle+twist_depth",
+        "blend+twist_angle"
+      ]
+    },
+    {
+      "time": "2026-12-12 22:50",
+      "added": 0,
+      "left_before": 103,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-13 02:23",
+      "added": 0,
+      "left_before": 100,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-13 03:04",
+      "added": 0,
+      "left_before": 100,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-13 22:50",
+      "added": 0,
+      "left_before": 100,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-14 22:50",
+      "added": 0,
+      "left_before": 100,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-15 13:13",
+      "added": 0,
+      "left_before": 99,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-15 13:14",
+      "added": 0,
+      "left_before": 99,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-15 13:14",
+      "added": 0,
+      "left_before": 99,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-15 20:59",
+      "added": 0,
+      "left_before": 99,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-15 22:50",
+      "added": 0,
+      "left_before": 99,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+ripplecone",
+        "swiglu+diffattn",
+        "swiglu+twist_angle",
+        "swiglu+qec",
+        "swiglu+twist_depth",
+        "swiglu+twist_pe",
+        "swiglu+epr"
+      ]
+    },
+    {
+      "time": "2026-12-16 22:50",
+      "added": 0,
+      "left_before": 96,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-17 00:20",
+      "added": 0,
+      "left_before": 96,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-17 22:50",
+      "added": 0,
+      "left_before": 90,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-18 22:50",
+      "added": 0,
+      "left_before": 82,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-19 22:50",
+      "added": 0,
+      "left_before": 76,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-20 22:50",
+      "added": 0,
+      "left_before": 71,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-21 22:50",
+      "added": 0,
+      "left_before": 79,
+      "good": [
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+twist_depth+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-22 22:15",
+      "added": 0,
+      "left_before": 96,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-22 22:50",
+      "added": 0,
+      "left_before": 96,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+kick",
+        "swiglu+epr",
+        "swiglu+ripplecone",
+        "swiglu+thickq",
+        "swiglu+twist_angle",
+        "swiglu+bornattn"
+      ]
+    },
+    {
+      "time": "2026-12-23 22:50",
+      "added": 0,
+      "left_before": 58,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-24 22:50",
+      "added": 0,
+      "left_before": 46,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-25 17:30",
+      "added": 0,
+      "left_before": 44,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-25 22:50",
+      "added": 0,
+      "left_before": 44,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-26 22:50",
+      "added": 0,
+      "left_before": 27,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-27 22:50",
+      "added": 0,
+      "left_before": 3,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-28 22:50",
+      "added": 0,
+      "left_before": 4,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-29 22:50",
+      "added": 0,
+      "left_before": 0,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    },
+    {
+      "time": "2026-12-30 22:50",
+      "added": 0,
+      "left_before": 9,
+      "good": [
+        "swiglu+twist_depth+tunnel",
+        "swiglu+qwalk",
+        "swiglu+tunnel",
+        "swiglu+diffattn",
+        "swiglu+grav+horizon",
+        "swiglu+grav+worm",
+        "swiglu+grav",
+        "swiglu+grav+repel",
+        "swiglu+kick",
+        "swiglu+fold"
+      ]
+    }
+  ]
+}

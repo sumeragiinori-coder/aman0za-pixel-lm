@@ -1,0 +1,23 @@
+{
+ "l1": 1.0,
+ "grid": [
+  {
+   "l1": 0.3,
+   "ev_mean": 0.9444,
+   "l0_mean": 228.78
+  },
+  {
+   "l1": 1.0,
+   "ev_mean": 0.8683,
+   "l0_mean": 43.29
+  },
+  {
+   "l1": 3.0,
+   "ev_mean": 0.725,
+   "l0_mean": 7.62
+  }
+ ],
+ "rule": "largest l1 with mean EV >= 0.85",
+ "model": "../../models/_exp/swiglu_qbyte@s1.pt",
+ "date": "2026-12-30 10:23"
+}

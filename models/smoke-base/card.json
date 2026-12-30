@@ -1,0 +1,14 @@
+{
+  "name": "smoke-base",
+  "mode": "pretrain",
+  "dataset": "smoke",
+  "init": null,
+  "preset": "tiny",
+  "steps": 400,
+  "step_done": 399,
+  "loss": 0.0287,
+  "bits_per_byte": 0.0414,
+  "finished": true,
+  "note": "動作確認用(学習文を暗記しただけ)",
+  "updated": "2026-12-09"
+}

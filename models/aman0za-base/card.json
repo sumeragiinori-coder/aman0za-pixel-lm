@@ -1,0 +1,19 @@
+{
+  "name": "aman0za-base",
+  "mode": "pretrain",
+  "dataset": "main",
+  "init": null,
+  "preset": "base",
+  "params_m": 91.8,
+  "ctx_pixels": 1024,
+  "steps": 20000,
+  "batch": 8,
+  "accum": 4,
+  "lr": 0.0003,
+  "pixels_per_step": 32768,
+  "step_done": 19999,
+  "loss": 0.6203,
+  "bits_per_byte": 0.895,
+  "updated": "2026-12-10 03:25",
+  "finished": true
+}

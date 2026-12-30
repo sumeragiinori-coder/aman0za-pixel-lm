@@ -1,0 +1,609 @@
+[
+ {
+  "kind": "swiglu+twist_depth+qbyte+qtwist+qab",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.490105825519323e-06,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 3.1
+ },
+ {
+  "kind": "swiglu+qbyte+qab@s1",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.358854115201666e-06,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.4
+ },
+ {
+  "kind": "swiglu+qbyte+qmeta@s1",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 7.691438316157748e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.9
+ },
+ {
+  "kind": "swiglu+qbyte@s1",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 8.225312136886741e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 3.8
+ },
+ {
+  "kind": "swiglu+qbyte+qab@s2",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.358854115201666e-06,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "kind": "swiglu+qbyte+qmeta@s2",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 7.691438316157748e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.6
+ },
+ {
+  "kind": "swiglu+qbyte@s2",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 8.225312136886741e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.5
+ },
+ {
+  "kind": "swiglu+qbyte+qfault",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.985030858700569e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.9
+ },
+ {
+  "kind": "swiglu+twist_depth+qbyte+qtwist+qfault",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.531846235182336e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.2
+ },
+ {
+  "kind": "swiglu+qbyte+qblur",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 7.197498149643184e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.5
+ },
+ {
+  "kind": "swiglu+twist_depth+qbyte+qtwist+qblur",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.998610083135102e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.8
+ },
+ {
+  "kind": "swiglu+arch_retnet",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_retnet+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.1478966433862295e-06,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.3
+ },
+ {
+  "kind": "swiglu+arch_retnet+twist_depth",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_retnet+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.1478966433862295e-06,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.2
+ },
+ {
+  "kind": "swiglu+arch_rwkv",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_rwkv+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.462581262043951e-08,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.0
+ },
+ {
+  "kind": "swiglu+arch_rwkv+twist_depth",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_rwkv+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 6.83404196456043e-08,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 3.0
+ },
+ {
+  "kind": "swiglu+arch_mingru",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_mingru+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.537573605115842e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.0
+ },
+ {
+  "kind": "swiglu+arch_mingru+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 9.982661931254853e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.3
+ },
+ {
+  "kind": "swiglu+arch_griffin",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_griffin+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 6.199516134654042e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.1
+ },
+ {
+  "kind": "swiglu+arch_griffin+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.1330107564360275e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.6
+ },
+ {
+  "kind": "swiglu+arch_mamba2",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_mamba2+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.3955236562967888e-06,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.2
+ },
+ {
+  "kind": "swiglu+arch_mamba2+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.2576688604603823e-06,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.3
+ },
+ {
+  "kind": "swiglu+arch_xlstm",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_xlstm+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.259300416721434e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.1
+ },
+ {
+  "kind": "swiglu+arch_xlstm+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 4.259300416721434e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.1
+ },
+ {
+  "kind": "swiglu+arch_ttt",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_ttt+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.489397025132284e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.2
+ },
+ {
+  "kind": "swiglu+arch_ttt+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 3.4043360574452204e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.2
+ },
+ {
+  "kind": "swiglu+arch_fnet",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_fnet+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.0544921788616377e-06,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.1
+ },
+ {
+  "kind": "swiglu+arch_fnet+twist_depth+qbyte+qtwist",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.1183691890779568e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.0
+ },
+ {
+  "kind": "swiglu+arch_qsann",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+arch_qsann+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 2.3748708489353036e-06,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.2
+ },
+ {
+  "kind": "qffn",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 5.595119265562265e-07,
+  "worst_param": "blocks.2.mlp.o.weight",
+  "speedups": [
+   "fast_mix=kron"
+  ],
+  "seconds": 2.3
+ },
+ {
+  "kind": "qffn+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.3771466416729853e-06,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_mix=kron",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.1
+ },
+ {
+  "kind": "qffn+arch_qsann+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 9.066665377185369e-07,
+  "worst_param": "decoder.heads.0.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_mix=kron",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.5
+ },
+ {
+  "kind": "swiglu+fmt_phase",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+fmt_phase+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 1.1871332170558332e-06,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.2
+ },
+ {
+  "kind": "swiglu+fmt_unit",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+fmt_unit+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 2.557058196598908e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.4
+ },
+ {
+  "kind": "swiglu+fmt_cmul",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+fmt_cmul+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 9.061393660467767e-07,
+  "worst_param": "decoder.heads.1.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.3
+ },
+ {
+  "kind": "swiglu+fmt_vq",
+  "verdict": "SAME",
+  "note": "no speed-up applies",
+  "seconds": 0.1
+ },
+ {
+  "kind": "swiglu+fmt_vq+qbyte",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 6.915535265887348e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 2.0
+ },
+ {
+  "kind": "swiglu+qbyte+q4",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 8.3245490421509e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.4
+ },
+ {
+  "kind": "swiglu+qbyte+q4+qhalf",
+  "verdict": "PASS",
+  "dloss": 0.0,
+  "dgrad": 6.152110140221132e-07,
+  "worst_param": "decoder.heads.2.gate",
+  "speedups": [
+   "fast_gates=kron4",
+   "fast_q4=kron",
+   "no_recompute=True",
+   "q4_expm=auto"
+  ],
+  "seconds": 1.7
+ }
+]

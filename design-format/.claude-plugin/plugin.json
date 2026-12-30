@@ -1,0 +1,9 @@
+{
+  "name": "n0a-app-design",
+  "version": "1.0.1",
+  "description": "N0A Studio の配色と画面デザインを、新しく作るアプリの標準にするスキル",
+  "author": {
+    "name": "皇杞 禱璃"
+  },
+  "license": "Apache-2.0"
+}

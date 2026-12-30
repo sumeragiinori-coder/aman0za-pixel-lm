@@ -1,0 +1,690 @@
+[
+  {
+    "kind": "blend+peel+qbyte+wrap",
+    "A": "peel",
+    "B": "wrap",
+    "context": "blend+qbyte",
+    "interaction": -0.318,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.2259,
+    "bpb_A": 2.2133,
+    "bpb_B": 2.3223,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "blend+peel+qbyte+ripple",
+    "A": "peel",
+    "B": "ripple",
+    "context": "blend+qbyte",
+    "interaction": -0.1145,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.1183,
+    "bpb_A": 2.2133,
+    "bpb_B": 2.0112,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "blend+tri+zeno",
+    "A": "tri",
+    "B": "zeno",
+    "context": "blend",
+    "interaction": -0.082,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.185,
+    "bpb_A": 2.0587,
+    "bpb_B": 2.1841,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+neg+tri",
+    "A": "neg",
+    "B": "tri",
+    "context": "blend",
+    "interaction": -0.0615,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9858,
+    "bpb_A": 1.9644,
+    "bpb_B": 2.0587,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+grav+tri",
+    "A": "grav",
+    "B": "tri",
+    "context": "blend",
+    "interaction": -0.0507,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.0061,
+    "bpb_A": 1.9739,
+    "bpb_B": 2.0587,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+hue+tri",
+    "A": "hue",
+    "B": "tri",
+    "context": "blend",
+    "interaction": -0.0418,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.0135,
+    "bpb_A": 1.9724,
+    "bpb_B": 2.0587,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "swiglu+qbyte+ripple",
+    "A": "qbyte",
+    "B": "ripple",
+    "context": "swiglu",
+    "interaction": -0.0255,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8055,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.8047,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+membrane+quad",
+    "A": "membrane",
+    "B": "quad",
+    "context": "blend",
+    "interaction": -0.0226,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.0503,
+    "bpb_A": 1.9998,
+    "bpb_B": 2.0489,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "swiglu+fmt_cmul+qbyte",
+    "A": "fmt_cmul",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0214,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8456,
+    "bpb_A": 1.8407,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+qbyte+shatter",
+    "A": "qbyte",
+    "B": "shatter",
+    "context": "swiglu",
+    "interaction": -0.0199,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8223,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.8159,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+fmt_phase+qbyte",
+    "A": "fmt_phase",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0184,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8818,
+    "bpb_A": 1.8739,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+fmt_vqn+qbyte",
+    "A": "fmt_vqn",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0178,
+    "seeds": [
+      0
+    ],
+    "bpb": 3.8297,
+    "bpb_A": 3.8212,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+fold+qbyte+thick",
+    "A": "fold",
+    "B": "thick",
+    "context": "blend+qbyte",
+    "interaction": -0.0147,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9788,
+    "bpb_A": 1.9815,
+    "bpb_B": 2.0037,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "swiglu+arch_mingru+qbyte",
+    "A": "arch_mingru",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0136,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8262,
+    "bpb_A": 1.8135,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_griffin+qbyte",
+    "A": "arch_griffin",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0103,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.7762,
+    "bpb_A": 1.7602,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+qbyte+qgb+qlink",
+    "A": "qgb",
+    "B": "qlink",
+    "context": "swiglu+qbyte",
+    "interaction": -0.0095,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8278,
+    "bpb_A": 1.8358,
+    "bpb_B": 1.8417,
+    "bpb_context": 1.8402
+  },
+  {
+    "kind": "swiglu+fmt_unit+qbyte",
+    "A": "fmt_unit",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0095,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8157,
+    "bpb_A": 1.7989,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_qsann+qbyte",
+    "A": "arch_qsann",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0094,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.1154,
+    "bpb_A": 2.0985,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+qbyte+shadow",
+    "A": "qbyte",
+    "B": "shadow",
+    "context": "swiglu",
+    "interaction": -0.0091,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.846,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.8288,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_retnet+qbyte",
+    "A": "arch_retnet",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0085,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8911,
+    "bpb_A": 1.8733,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_rwkv+qbyte",
+    "A": "arch_rwkv",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0081,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8287,
+    "bpb_A": 1.8105,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_mamba2+qbyte",
+    "A": "arch_mamba2",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0073,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8244,
+    "bpb_A": 1.8054,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+qbyte+shadow+thick",
+    "A": "shadow",
+    "B": "thick",
+    "context": "blend+qbyte",
+    "interaction": -0.0071,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.0023,
+    "bpb_A": 1.9974,
+    "bpb_B": 2.0037,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "swiglu+qbyte+twist_depth",
+    "A": "qbyte",
+    "B": "twist_depth",
+    "context": "swiglu",
+    "interaction": -0.0068,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8154,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.7959,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+define+peel+qbyte",
+    "A": "define",
+    "B": "peel",
+    "context": "blend+qbyte",
+    "interaction": -0.0059,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.2082,
+    "bpb_A": 1.9925,
+    "bpb_B": 2.2133,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "blend+born+neg",
+    "A": "born",
+    "B": "neg",
+    "context": "blend",
+    "interaction": -0.0053,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.9444,
+    "bpb_A": 2.9611,
+    "bpb_B": 1.9644,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "swiglu+peel+qbyte",
+    "A": "peel",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0045,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8866,
+    "bpb_A": 1.8648,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+tunnel+twist_depth",
+    "A": "tunnel",
+    "B": "twist_depth",
+    "context": "swiglu",
+    "interaction": -0.0035,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "bpb": 1.7664333333333335,
+    "bpb_A": 1.7653999999999999,
+    "bpb_B": 1.803,
+    "bpb_context": 1.7984666666666669
+  },
+  {
+    "kind": "swiglu+arch_xlstm+qbyte",
+    "A": "arch_xlstm",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": -0.0033,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.85,
+    "bpb_A": 1.827,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+grav+repel",
+    "A": "grav",
+    "B": "repel",
+    "context": "blend",
+    "interaction": -0.0015,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9707,
+    "bpb_A": 1.9739,
+    "bpb_B": 1.9741,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+hue+neg",
+    "A": "hue",
+    "B": "neg",
+    "context": "blend",
+    "interaction": -0.001,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.96,
+    "bpb_A": 1.9724,
+    "bpb_B": 1.9644,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+qbyte+shadow+wrap",
+    "A": "shadow",
+    "B": "wrap",
+    "context": "blend+qbyte",
+    "interaction": 0.0015,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.3295,
+    "bpb_A": 1.9974,
+    "bpb_B": 2.3223,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "swiglu+qbyte+thick",
+    "A": "qbyte",
+    "B": "thick",
+    "context": "swiglu",
+    "interaction": 0.0025,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8457,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.8169,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_retnet+twist_depth",
+    "A": "arch_retnet",
+    "B": "twist_depth",
+    "context": "swiglu",
+    "interaction": 0.0033,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8586,
+    "bpb_A": 1.8733,
+    "bpb_B": 1.7959,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+fold+qbyte",
+    "A": "fold",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": 0.0043,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8429,
+    "bpb_A": 1.8123,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+hue+twist_depth",
+    "A": "hue",
+    "B": "twist_depth",
+    "context": "blend",
+    "interaction": 0.0049,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9289,
+    "bpb_A": 1.9724,
+    "bpb_B": 1.9274,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "swiglu+qbyte+wrap",
+    "A": "qbyte",
+    "B": "wrap",
+    "context": "swiglu",
+    "interaction": 0.005,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9209,
+    "bpb_A": 1.8402,
+    "bpb_B": 1.8896,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+aux_mid+grav",
+    "A": "aux_mid",
+    "B": "grav",
+    "context": "blend",
+    "interaction": 0.0057,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9716,
+    "bpb_A": 1.9678,
+    "bpb_B": 1.9739,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "swiglu+define+qbyte",
+    "A": "define",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": 0.006,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.839,
+    "bpb_A": 1.8067,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+half+qbyte+tri+twist_depth",
+    "A": "qbyte",
+    "B": "twist_depth",
+    "context": "blend+half+tri",
+    "interaction": 0.0081,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9659,
+    "bpb_A": 1.9811,
+    "bpb_B": 1.9613,
+    "bpb_context": 1.9846
+  },
+  {
+    "kind": "swiglu+arch_ttt+qbyte",
+    "A": "arch_ttt",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": 0.0098,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.0387,
+    "bpb_A": 2.0026,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+arch_rwkv+twist_depth",
+    "A": "arch_rwkv",
+    "B": "twist_depth",
+    "context": "swiglu",
+    "interaction": 0.0135,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.806,
+    "bpb_A": 1.8105,
+    "bpb_B": 1.7959,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "swiglu+q4+qbyte+qhalf",
+    "A": "q4",
+    "B": "qhalf",
+    "context": "swiglu+qbyte",
+    "interaction": 0.0148,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.8198,
+    "bpb_A": 1.822,
+    "bpb_B": 1.8232,
+    "bpb_context": 1.8402
+  },
+  {
+    "kind": "swiglu+arch_fnet+qbyte",
+    "A": "arch_fnet",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": 0.0219,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.4106,
+    "bpb_A": 2.3624,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  },
+  {
+    "kind": "blend+qbyte+thick+wrap",
+    "A": "thick",
+    "B": "wrap",
+    "context": "blend+qbyte",
+    "interaction": 0.0288,
+    "seeds": [
+      0
+    ],
+    "bpb": 2.3631,
+    "bpb_A": 2.0037,
+    "bpb_B": 2.3223,
+    "bpb_context": 1.9917
+  },
+  {
+    "kind": "blend+twist_angle+twist_depth",
+    "A": "twist_angle",
+    "B": "twist_depth",
+    "context": "blend",
+    "interaction": 0.039,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9306,
+    "bpb_A": 1.94,
+    "bpb_B": 1.9274,
+    "bpb_context": 1.9758
+  },
+  {
+    "kind": "blend+half+neg+tri",
+    "A": "half",
+    "B": "neg",
+    "context": "blend+tri",
+    "interaction": 0.0565,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.9682,
+    "bpb_A": 1.9846,
+    "bpb_B": 1.9858,
+    "bpb_context": 2.0587
+  },
+  {
+    "kind": "blend+half+op+tri",
+    "A": "half",
+    "B": "op",
+    "context": "blend+tri",
+    "interaction": 0.0613,
+    "seeds": [
+      0
+    ],
+    "bpb": 1.971,
+    "bpb_A": 1.9846,
+    "bpb_B": 1.9838,
+    "bpb_context": 2.0587
+  },
+  {
+    "kind": "swiglu+fmt_vq+qbyte",
+    "A": "fmt_vq",
+    "B": "qbyte",
+    "context": "swiglu",
+    "interaction": 0.4355,
+    "seeds": [
+      0
+    ],
+    "bpb": 4.0515,
+    "bpb_A": 3.5897,
+    "bpb_B": 1.8402,
+    "bpb_context": 1.8139
+  }
+]

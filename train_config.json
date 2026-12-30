@@ -1,0 +1,17 @@
+{
+  "dataset": "main",
+  "hf_sources": [
+    "wiki-ja",
+    "code",
+    "oasst2-ja",
+    "dolly-ja"
+  ],
+  "hf_limit_mb": 1500,
+  "base_model": "aman0za-base",
+  "preset": "base",
+  "pretrain_steps": 20000,
+  "chat_model": "aman0za-chat",
+  "sft_steps": 2000,
+  "batch": 8,
+  "accum": 4
+}

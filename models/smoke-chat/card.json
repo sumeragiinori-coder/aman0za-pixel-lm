@@ -1,0 +1,14 @@
+{
+  "name": "smoke-chat",
+  "mode": "sft",
+  "dataset": "smoke",
+  "init": "smoke-base",
+  "preset": null,
+  "steps": 150,
+  "step_done": 149,
+  "loss": 0.1011,
+  "bits_per_byte": 0.1458,
+  "finished": true,
+  "note": "動作確認用(学習文を暗記しただけ)",
+  "updated": "2026-12-09"
+}

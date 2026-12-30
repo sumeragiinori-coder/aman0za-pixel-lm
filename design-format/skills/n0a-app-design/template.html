@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: Apache-2.0 / Copyright 2026 The AmaN0zA project contributors
+     Arrow icon: Feather Icons, MIT License, Copyright (c) 2013-2023 Cole Bemis -->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アプリ名</title>
+<link rel="stylesheet" href="n0a.css">
+</head>
+<body>
+<aside id="side">
+  <!-- replace the glyph with one that fits the app; keep the gradient tile -->
+  <div class="brand"><div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></div><span>アプリ名<small>短い説明</small></span></div>
+  <button class="primary"><span class="plus">+</span>新しく作る</button>
+  <div class="label">一覧</div>
+  <nav class="nav"><button class="item active">選択中の項目</button><button class="item">ほかの項目</button></nav>
+  <div class="sidefoot">
+    <div class="status"><span class="dot on"></span>準備完了</div>
+    <button class="iconbtn" id="setBtn" title="設定" aria-label="設定"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg></button>
+  </div>
+</aside>
+<main id="main">
+  <div id="top">
+    <button class="iconbtn" id="sideBtn" title="サイドバー" aria-label="サイドバー"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button>
+    <div id="title">画面の題名</div><div style="width:32px"></div>
+  </div>
+  <div id="scroll"><div class="wrap">
+    <div class="hello"><div class="logo big"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></div><h1>こんにちは</h1><p>アプリの説明を1行で</p></div>
+    <div class="box"><textarea rows="1" placeholder="入力…" aria-label="入力"></textarea><div class="row"><button class="send" title="実行" aria-label="実行"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div></div>
+    <h2>カード</h2>
+    <div class="card on"><div><div class="n">選択中 <span class="badge">使用中</span></div><div class="d">補足の説明</div></div><button class="btn ghost push">詳細</button></div>
+    <div class="card"><div><div class="n">通常の項目</div><div class="d">補足の説明</div></div><button class="btn push" id="demo">実行</button></div>
+    <h2>表</h2>
+    <div class="tablebox"><table><tr><th>項目</th><th style="width:40%">進み具合</th><th class="num">値</th></tr><tr><td>例A</td><td><div class="bar"><i style="width:72%"></i></div></td><td class="num">72</td></tr><tr><td>例B</td><td><div class="bar"><i style="width:35%"></i></div></td><td class="num">35</td></tr></table></div>
+  </div></div>
+</main>
+<aside id="settings" aria-label="設定">
+  <header><h2>設定</h2><button class="iconbtn" id="closeSet" aria-label="閉じる">✕</button></header>
+  <div class="body"><div class="field"><label for="s1">名前</label><input type="text" id="s1"></div><div class="field"><label for="s2">強さ <span>50</span></label><input type="range" id="s2"></div></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $ = s => document.querySelector(s);
+const toast = t => { const e = $("#toast"); e.textContent = t; e.classList.add("show"); setTimeout(() => e.classList.remove("show"), 2200); };
+$("#sideBtn").onclick = e => { e.stopPropagation(); $("#side").classList.toggle("hidden"); };
+$("#main").addEventListener("click", () => { if (innerWidth <= 720) $("#side").classList.add("hidden"); });   // narrow: tap outside closes
+$("#setBtn").onclick = () => $("#settings").classList.add("open");
+$("#closeSet").onclick = () => $("#settings").classList.remove("open");
+$("#demo").onclick = () => toast("完了しました");
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#settings").classList.remove("open"); });
+if (innerWidth <= 720) $("#side").classList.add("hidden");
+</script>
+</body>
+</html>

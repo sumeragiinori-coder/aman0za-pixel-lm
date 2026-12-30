@@ -1,0 +1,18 @@
+{
+  "name": "main",
+  "created": "2026-12-09",
+  "sources": {
+    "hf": {
+      "wiki-ja": "wikimedia/wikipedia",
+      "code": "codeparrot/codeparrot-clean",
+      "oasst2-ja": "llm-jp/oasst2-33k-ja",
+      "dolly-ja": "kunishou/databricks-dolly-15k-ja"
+    },
+    "hf_limit_mb": 1500,
+    "text_dir": [],
+    "chat_jsonl": []
+  },
+  "pretrain_pixels": 1061976816,
+  "sft_pixels": 28439345,
+  "sft_dialogs": 47717
+}

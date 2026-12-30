@@ -1,0 +1,19 @@
+{
+  "name": "aman0za-chat",
+  "mode": "sft",
+  "dataset": "main",
+  "init": "aman0za-base",
+  "preset": null,
+  "params_m": 91.8,
+  "ctx_pixels": 1024,
+  "steps": 2000,
+  "batch": 8,
+  "accum": 4,
+  "lr": 5e-05,
+  "pixels_per_step": 32768,
+  "step_done": 1999,
+  "loss": 0.476,
+  "bits_per_byte": 0.6867,
+  "updated": "2026-12-10 04:37",
+  "finished": true
+}

@@ -1,0 +1,10 @@
+{
+  "d_model": 768,
+  "n_layer": 12,
+  "n_head": 12,
+  "d_ff": 2048,
+  "max_pixels": 1024,
+  "rope_theta": 10000.0,
+  "dropout": 0.0,
+  "arch": "aman0za-pixellm-v1"
+}

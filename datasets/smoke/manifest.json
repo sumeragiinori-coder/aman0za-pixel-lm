@@ -1,0 +1,17 @@
+{
+  "name": "smoke",
+  "created": "2026-12-09",
+  "sources": {
+    "hf": {},
+    "hf_limit_mb": null,
+    "text_dir": [
+      "datasets/smoke/raw"
+    ],
+    "chat_jsonl": [
+      "datasets/smoke/raw/smoke_chat.jsonl"
+    ]
+  },
+  "pretrain_pixels": 13978,
+  "sft_pixels": 85,
+  "sft_dialogs": 3
+}

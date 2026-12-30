@@ -1,0 +1,3 @@
+{"messages":[{"role":"user","content":"日本の首都は?"},{"role":"assistant","content":"日本の首都は東京です。"}]}
+{"messages":[{"role":"user","content":"一番高い山は?"},{"role":"assistant","content":"富士山です。標高は三七七六メートルです。"}]}
+{"messages":[{"role":"user","content":"Pythonで1から10まで表示して"},{"role":"assistant","content":"for i in range(1, 11):\n    print(i)"}]}
