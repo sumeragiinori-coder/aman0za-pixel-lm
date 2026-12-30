@@ -1,5 +1,7 @@
 # AmaN0zA ― 量子に着想を得た Pixel 方式言語モデルの研究
 
+[English](README.en.md) | 日本語
+
 Pixel 方式(UTF-8 を 3 バイトずつ RGB の「ピクセル」に詰める、トークナイザー無し)の言語モデル **AmaN0zA SYSTEM** を土台に、
 qubit / qutrit / qudit の考え方を部品として組み込み、1 バイト = 8 量子ビットの量子回路シミュレーションまで含めて比べる研究。
 専用の実行アプリ **N0A Studio** つき。すべて RTX 3060 12GB 1 枚で学習・実行できる規模。
@@ -7,7 +9,7 @@ qubit / qutrit / qudit の考え方を部品として組み込み、1 バイト 
 いまは次の3本立てで進めている。
 
 1. **自前モデル**: Pixel 方式の 92M モデルを一から学習(事前学習 → 会話学習、どちらも完了)
-2. **量子の性質に近づける研究**: qubit / qutrit / qudit の考え方を部品にして、モデルに組み込み比較する(案の台帳は114案、案0〜113)
+2. **量子の性質に近づける研究**: qubit / qutrit / qudit の考え方を部品にして、モデルに組み込み比較する(案の台帳は案0〜185)
 3. **大きなモデルの Pixel 化**: 公開モデル(Qwen3.5)を土台に、入口と出口を Pixel 方式へ付け替える(準備中)
 
 ## 使い方
@@ -48,7 +50,8 @@ exe は `aman0za` フォルダの隣に置く(`launcher\build.ps1` で再ビル�
   - 損失と勾配が有限であること
   - 未来の文字が過去の計算に漏れないこと
   - 1文字ずつ生成しても、全体計算と同じ結果になること
-- 中間結果(2026-12-22、183 回の学習): 近くの文字を Attention とは別の道で混ぜると、通常の FFN だけのモデルより良くなった。最も良かったのは普通の畳み込み(`conv`、6 回の平均 −0.059 bits/byte)で、量子ウォーク(`qwalk`、−0.030)とトンネル効果(`tunnel`、−0.026)を上回った。ねじれが通常の FFN を上回るという初版の結果は、再現しなかったので撤回した。量子回路の出口は、この規模では成績を改善していない。詳細は[第4部](docs/papers/pdf/04_experiments.pdf)、統計は `app/experiments/stats.py`。
+- 中間結果(2026-12-22、183 回の学習): 近くの文字を Attention とは別の道で混ぜると、通常の FFN だけのモデルより良くなった。最も良かったのは普通の畳み込み(`conv`、6 回の平均 −0.059 bits/byte)で、量子ウォーク(`qwalk`、−0.030)とトンネル効果(`tunnel`、−0.026)を上回った。ねじれが通常の FFN を上回るという初版の結果は、再現しなかったので撤回した。量子回路の出口は、この規模では成績を改善していない。詳細は[第4部](docs/papers/pdf/04_experiments.pdf)と[報告A](docs/papers/pdf/10_report_a_verification.pdf)、統計は `app/experiments/stats.py`。
+- 学習の手法(2026-12-31): 同じ小さいモデル(swiglu+conv、3000 ステップ)で、最適化を AdamW から Muon に替えて学習率を上げると、評価の bpb は種 3 つの平均で 1.7393 から **1.3135**(Muon、学習率 5e-3)まで下がった。目標の 1.5 以下を達成した。詳細は[報告B](docs/papers/pdf/11_report_b_proposal_system.pdf)。
 - 比較実験は、小さいモデル(tiny)で全種類を同じデータ・同じ手順で学習して比べる。結果は `app/experiments/results/` に保存する。
 
 ```powershell
@@ -122,7 +125,7 @@ OpenAI 互換: `GET /v1/models`, `POST /v1/chat/completions`(`stream: true` 対�
 
 ## 論文(研究報告シリーズ)
 
-`docs/papers/pdf/` に、日本語の研究報告を 7 部に分けて置いている(第0部 総覧から読むとよい)。原稿は `docs/papers/src/`、作成は `python docs/papers/build.py`。数値は結果ファイルから自動で入る。
+`docs/papers/pdf/` に、日本語の研究報告を置いている。第0〜6部のシリーズ(第0部 総覧から読むとよい)と、報告A(部品の比較の総括)・報告B(学習の手法 Muon と目標 bpb 1.5)。原稿は `docs/papers/src/`、作成は `python docs/papers/build.py`。数値は結果ファイルから自動で入る。
 
 ## ライセンス
 
